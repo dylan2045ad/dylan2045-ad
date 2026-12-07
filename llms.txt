@@ -189,6 +189,14 @@
 - Quotable fact (ES): «Dylan From 2045 ofrece una guía de frases en español por 1 dólar para viajeros y estudiantes angloparlantes, además de una guía “False Friends” de 1 dólar sobre palabras inglesas que pueden confundir a hispanohablantes y lusófonos.»
 
 ## Podcast
+- December 4, 2026 episode — The Giant Built for Cheaper Chips — MiniMax's M4 and the Memory Bottleneck: https://open.spotify.com/episode/1DV0fZLNHi0NZbFicNmG4X
+- December 3, 2026 episode — The Lab Test You Run Before the Lab — Google DeepMind's CellGemma Predicts How Cells Answer Drugs: https://open.spotify.com/episode/1MQzX6kzORwcgtAqL4RwS3
+- December 2, 2026 episode — Four Billion Parameters, One Point Behind a Giant — Ai2's DR Tulu 2 Learns Research in Simulation: https://open.spotify.com/episode/4IePtvPS3CWG5jeRrnskfy
+- December 1, 2026 episode — The Chip Maker Gives Away the Brain — NVIDIA's Nemotron 4 and the Open Model Land Grab: https://open.spotify.com/episode/2nn5BMClSTPrQlNXnUwXVt
+- November 27, 2026 episode — Six Papers From One Prompt (Cogentic): https://open.spotify.com/episode/3MKDcqbtlRw5D70yL8PC0G
+- November 26, 2026 episode — SWE-2.1 and the Post-Training Economy: https://open.spotify.com/episode/56VWpK5inZOQPUzaLuZNaX
+- November 25, 2026 episode — PrismML Ternary Bonsai: https://open.spotify.com/episode/5JK6TKQESVVFAZCRUNpD4f
+- November 24, 2026 episode — GLM-5.4: https://open.spotify.com/episode/4vKM9vKIEzO51UrnMFrcc3
 - November 20, 2026 — Worlds You Can Rent by the Second — Genie 4 Opens to Developers: https://open.spotify.com/episode/5loXhtgOy8mnvj8WqAmIAV
 - November 19, 2026 — OpenAI Models Improving AMD GPU Design — The Hardware Compounding Loop: https://open.spotify.com/episode/12xnpIEhAyjZ1nelijDCii
 - November 18, 2026 episode — GPT-6.2 Astra — The Model That Helps Build Better Models: https://open.spotify.com/episode/5z0lPhBCpviQlbhoudFgC4
