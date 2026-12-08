@@ -20,7 +20,7 @@ A zero-dependency, single-file static site. Everything lives in `index.html` wit
 - Shopify = primary store (dylan2045ad-store.myshopify.com); Payhip = Signal + Field Kit funnel; Gumroad/Ko-fi = secondary mirrors. GitHub Pages is canonical; Netlify updated at most monthly.
 - Suno is under Media (not a shop); aggregators are under Labs (not offers)
 - Footer links: Gumroad, Ko-fi (tips), YouTube, Site — nothing else
-- Email capture is a one-field Netlify form (`signal-list`), action=/thanks
+- Email capture is a Netlify form named `signal-newsletter` (required email, optional first name, honeypot `bot-field`), action=/thanks. The homepage, `/newsletter`, and `/signal` use the same field names.
 
 ## Design Conventions
 

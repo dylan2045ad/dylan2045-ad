@@ -1,11 +1,19 @@
 {
-  "canonicalPayhip": "https://payhip.com/b/4tHmb",
+  "canonicalPayhip": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26",
   "fieldKit": {
     "name": "Field Kit",
     "priceLabel": "$17",
-    "url": "https://payhip.com/b/V472q"
+    "url": "https://payhip.com/b/V472q?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
   },
   "issues": [
+    {
+      "number": 17,
+      "title": "Own the Brain, Own the Risk",
+      "date": "2026-12-03",
+      "teaser": "Free on Payhip.",
+      "cover": "signal-issue-17-cover.jpg",
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
+    },
     {
       "number": 16,
       "title": "The Labeler and the Installer",
@@ -13,7 +21,7 @@
       "teaser": "Amazon showed that AI agents found a zero-day in a medical labeling tool in about 11 minutes. Then CISA added a Drupal installer flaw that was already being used on live sites a day after the patch.",
       "cover": "signal-issue-16-cover-og.jpg",
       "page": "signal-issue-16.html",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 14,
@@ -22,7 +30,7 @@
       "teaser": "The proof is getting cheaper, the machines are getting closer, and the control is getting faster.",
       "cover": "og-image.png",
       "page": "signal-issue-14.html",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 13,
@@ -31,7 +39,7 @@
       "teaser": "The code is becoming provable faster than the hardware is.",
       "cover": "og-image.png",
       "page": "signal-issue-13.html",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 12,
@@ -40,7 +48,7 @@
       "teaser": "Agents are getting longer-running, more embodied, more open, and more powerful — all at once.",
       "cover": "og-image.png",
       "page": "signal-issue-12.html",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 11,
@@ -49,7 +57,7 @@
       "teaser": "The exploitation window just got a price tag. And the same story is already melting the frozen aisle.",
       "cover": "signal-issue-11-cover.jpg",
       "page": "signal-issue-11.html",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 10,
@@ -58,7 +66,7 @@
       "teaser": "We are awake 16 hours a day and we will spend 8 hours playing and working in these worlds.",
       "cover": "signal-issue-10-cover.jpg",
       "page": "signal-issue-10.html",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 9,
@@ -67,7 +75,7 @@
       "teaser": "Give the system a small, auditable job and keep the handoff visible.",
       "cover": "signal-issue-09-cover.jpg",
       "page": "signal-issue-09.html",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 8,
@@ -75,7 +83,7 @@
       "date": "2026-10-15",
       "teaser": "Last week was the speed surcharge: same model, different bill. This week the bill didn't move — your limits did. Set per-project caps and write a fallback for every workflow.",
       "cover": "1-signal-issue-08-cover.jpg",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 7,
@@ -84,7 +92,7 @@
       "teaser": "Last week the Signal was which line on the Sol card you actually pay. This week OpenAI added a new line you can ask for by name: Ultrafast. Same model id. Different bill.",
       "cover": "signal-issue-07-cover.jpg",
       "page": "signal-issue-07.html",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 6,
@@ -93,7 +101,7 @@
       "teaser": "The Sol sticker held. The new cut is the cache read: past 272K input tokens, the whole request reprices.",
       "cover": "signal-issue-06-cover.jpg",
       "page": "signal-issue-06.html",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 5,
@@ -101,7 +109,7 @@
       "date": "2026-09-24",
       "teaser": "A 5-minute brief. The free issue is the brief; the Field Kit is the $17 decision ZIP (ledger, kill switch, shock drill).",
       "cover": "signal-cover.jpg",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 3,
@@ -109,7 +117,7 @@
       "date": "",
       "teaser": "Free on Payhip.",
       "cover": "",
-      "url": "https://payhip.com/b/4tHmb"
+      "url": "https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26"
     },
     {
       "number": 1,
