@@ -5,11 +5,11 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="The Signal archive and latest issue: Issue 15, The Clock and the Key. Free to read.">
-<title>The Signal - Latest Issue 15: The Clock and the Key | Dylan From 2045</title>
+<meta name="description" content="The Signal archive and latest issue: Issue 17, Own the Brain, Own the Risk. Free to read.">
+<title>The Signal - Latest Issue 17: Own the Brain, Own the Risk | Dylan From 2045</title>
 <meta property="og:type" content="website">
-<meta property="og:title" content="The Signal - Latest Issue 15: The Clock and the Key">
-<meta property="og:description" content="Issue 15: The Clock and the Key. Free weekly brief on the agent economy and the decisions worth making before the crowd arrives.">
+<meta property="og:title" content="The Signal - Latest Issue 17: Own the Brain, Own the Risk">
+<meta property="og:description" content="Issue 17: Own the Brain, Own the Risk. December 3, 2026. Free on Payhip.">
 <meta property="og:image" content="https://dylan2045ad.github.io/dylan2045-ad/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
@@ -28,14 +28,22 @@ h1{font-family:'Audiowide','Orbitron',sans-serif;font-weight:400;font-size:clamp
 .proof ul{list-style:none;display:flex;flex-direction:column;gap:10px;font-size:.9rem;font-weight:400;color:var(--muted)}
 .proof li::before{content:'\25B8 ';color:var(--cyan)}
 .buy{display:block;text-align:center}
-a.btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 34px;border-radius:12px;font-size:clamp(.85rem,2.4vw,1rem);font-weight:800;letter-spacing:.12em;text-decoration:none;text-transform:uppercase;color:#05050c;border:2px solid transparent;background:linear-gradient(135deg,#00e8ff 0%,#5af0ff 45%,#b8f8ff 100%);box-shadow:0 6px 24px rgba(0,232,255,.45),0 0 40px rgba(0,232,255,.2);transition:transform .18s ease,box-shadow .18s ease}
-a.btn:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(0,232,255,.55),0 0 50px rgba(0,232,255,.28)}
+a.btn,button.btn{display:inline-flex;align-items:center;justify-content:center;padding:16px 34px;border-radius:12px;font-size:clamp(.85rem,2.4vw,1rem);font-weight:800;letter-spacing:.12em;text-decoration:none;text-transform:uppercase;color:#05050c;border:2px solid transparent;background:linear-gradient(135deg,#00e8ff 0%,#5af0ff 45%,#b8f8ff 100%);box-shadow:0 6px 24px rgba(0,232,255,.45),0 0 40px rgba(0,232,255,.2);transition:transform .18s ease,box-shadow .18s ease}
+a.btn:hover,button.btn:hover{transform:translateY(-2px);box-shadow:0 10px 32px rgba(0,232,255,.55),0 0 50px rgba(0,232,255,.28)}
 a.btn-sec{background:linear-gradient(135deg,#00ff9d 0%,#5affc0 100%);box-shadow:0 6px 24px rgba(0,255,157,.4)}
 .expansion{padding:20px 22px;border-radius:14px;background:var(--card);border:1px solid rgba(0,255,157,.4)}
 .expansion h2{font-size:.72rem;letter-spacing:.26em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
 .expansion ul{list-style:none;display:flex;flex-direction:column;gap:8px;font-size:.88rem;font-weight:400;color:var(--muted);margin:12px 0}
 .expansion li::before{content:'\25B8 ';color:var(--magenta)}
 .fine{font-size:.72rem;letter-spacing:.04em;color:rgba(232,234,248,.6);line-height:1.7}
+form{display:flex;flex-direction:column;gap:12px;text-align:left}
+label{display:flex;flex-direction:column;gap:6px;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+input[type="email"],input[type="text"]{width:100%;min-height:44px;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:#05050c;color:var(--text);font:inherit;font-size:1rem;letter-spacing:0;text-transform:none}
+button.btn{width:100%;font-family:inherit;cursor:pointer}
+.hp{display:none}
+.consent{margin:0;text-align:center;font-size:.75rem;letter-spacing:.04em;text-transform:none;color:rgba(232,234,248,.7)}
+.audiobook-next{margin:8px 0 0;text-align:center}
+.audiobook-next a{color:var(--cyan)}
 </style>
 <link rel="canonical" href="https://dylan2045ad.github.io/dylan2045-ad/signal.html">
 <meta property="og:url" content="https://dylan2045ad.github.io/dylan2045-ad/signal.html">
@@ -45,11 +53,25 @@ a.btn-sec{background:linear-gradient(135deg,#00ff9d 0%,#5affc0 100%);box-shadow:
   <a class="back" href="index.html">&larr; The Signal</a>
   <header>
     <h1>The Signal</h1>
-    <div class="price-tag">Latest: Issue #15 &mdash; The Clock and the Key &mdash; Free</div>
+    <div class="price-tag">Latest: Issue 17 &mdash; Own the Brain, Own the Risk &mdash; Free</div>
   </header>
-  <p class="who">For builders in the AI economy who need the shifts that affect their stack, not the hype. Read the newest public issue below, then subscribe free for the next one.</p>
+  <p class="who">For builders in the AI economy who need the shifts that affect their stack, not the hype. Issue 17 (December 3, 2026) is free on Payhip. Leave your email here for the next one.</p>
+  <form name="signal-newsletter" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="signal-newsletter">
+    <p class="hp">
+      <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+    </p>
+    <label>First name (optional)
+      <input type="text" name="first-name" autocomplete="given-name" maxlength="80">
+    </label>
+    <label>Email
+      <input type="email" name="email" required autocomplete="email" maxlength="200">
+    </label>
+    <button class="btn" type="submit">Email me the next issue</button>
+    <p class="consent">Free weekly issue. Unsubscribe anytime.</p>
+  </form>
   <div class="proof">
-    <h2>Inside Issue #12</h2>
+    <h2>Earlier on this site: Issue 12</h2>
     <ul>
       <li>Why longer-running agents change the unit of work from turns to hours</li>
       <li>What embodied AI changes about control and responsibility</li>
@@ -59,7 +81,9 @@ a.btn-sec{background:linear-gradient(135deg,#00ff9d 0%,#5affc0 100%);box-shadow:
     </ul>
   </div>
   <div class="buy">
-    <a class="btn" href="signal-issue-12.html">Read Issue 12 Free</a>
+    <a class="btn" href="https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26" target="_blank" rel="noopener">Read Issue 17 free</a>
+    <p class="audiobook-next">Liked the <a href="https://payhip.com/b/NrLQ4?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26" target="_blank" rel="noopener">free audiobook</a>? <a href="https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26" target="_blank" rel="noopener">Get The Signal free</a></p>
+    <p class="fine" style="margin-top:14px"><a href="signal-issue-12.html" style="color:#00e8ff">Read Issue 12 on this site</a></p>
   </div>
   <div class="expansion">
     <h2>When you're ready for the complete decision system</h2>
@@ -74,8 +98,8 @@ a.btn-sec{background:linear-gradient(135deg,#00ff9d 0%,#5affc0 100%);box-shadow:
     <p class="fine">Cost per outcome formula: total operating cost / completed acceptable outcomes. Assumptions used in examples: $20 AI/tools, $60 review time, $20 failure cost, 20 completed outcomes. All examples are worked examples for illustration, not observed customer results.</p>
   </div>
   <div class="buy">
-    <a class="btn" href="https://payhip.com/b/4tHmb" target="_blank" rel="noopener">Subscribe to The Signal (free)</a>
-    <a class="btn btn-sec" href="https://payhip.com/b/V472q" target="_blank" rel="noopener">Get the complete decision system for $17</a>
+    <a class="btn" href="https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26" target="_blank" rel="noopener">Subscribe to The Signal (free)</a>
+    <a class="btn btn-sec" href="https://payhip.com/b/V472q?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26" target="_blank" rel="noopener">Get the complete decision system for $17</a>
   </div>
   <p class="fine">Refunds: if a paid file doesn't deliver what's listed above, reply to your receipt within 14 days for a full refund.</p>
 </div>

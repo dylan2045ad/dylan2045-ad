@@ -27,8 +27,9 @@
       .card { background: #0b0d1ddd; border: 1px solid #00e8ff66; border-radius: 14px; padding: 26px; }
       .note { color: #cfd2e5; }
       form { display: flex; flex-direction: column; gap: 16px; margin-top: 18px; }
-      label { font-size: 0.95rem; }
-      input[type="email"] {
+      form label { display: flex; flex-direction: column; gap: 6px; font-size: 0.95rem; }
+      input[type="email"],
+      input[type="text"] {
         width: 100%;
         padding: 12px 14px;
         border-radius: 10px;
@@ -53,8 +54,10 @@
         cursor: pointer;
       }
       .btn:hover { background: #00e8ff44; }
+      button.btn { font-family: inherit; cursor: pointer; width: 100%; }
       .micro { color: #8a8fa8; font-size: 0.8rem; }
-      .hidden-field { display: none; }
+      .hidden-field, .hp { display: none; }
+      .audiobook-next { margin: 0; }
       a { color: #4deeff; }
     </style>
   </head>
@@ -65,16 +68,31 @@
         <h1>Get The Signal free</h1>
         <p class="note">
           A concise weekly brief on the agent economy, creator systems, and the
-          decisions worth making before the crowd arrives. Latest: Issue 15, The
-          Clock and the Key.
+          decisions worth making before the crowd arrives. Latest: Issue 17, Own
+          the Brain, Own the Risk (December 3, 2026).
         </p>
       </div>
       <div class="card">
-        <a class="btn" href="https://payhip.com/b/4tHmb" target="_blank" rel="noopener">Get The Signal free</a>
-        <p class="micro">Claim the free Signal on Payhip to join the list. One email a week. Unsubscribe anytime.</p>
+        <form name="signal-newsletter" method="POST" action="/thanks" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="signal-newsletter">
+          <p class="hp">
+            <label>Do not fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+          </p>
+          <label>First name (optional)
+            <input type="text" name="first-name" autocomplete="given-name" maxlength="80">
+          </label>
+          <label>Email
+            <input type="email" name="email" required autocomplete="email" maxlength="200">
+          </label>
+          <button class="btn" type="submit">Email me the next issue</button>
+          <p class="micro">Free weekly issue. Unsubscribe anytime.</p>
+        </form>
+        <a class="btn" href="https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26" target="_blank" rel="noopener" style="margin-top:8px">Get The Signal free</a>
+        <p class="micro">Or claim the current issue on Payhip. One email a week.</p>
+        <p class="audiobook-next">Liked the <a href="https://payhip.com/b/NrLQ4?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26" target="_blank" rel="noopener">free audiobook</a>? <a href="https://payhip.com/b/4tHmb?utm_source=netlify&utm_medium=site&utm_campaign=signal_dec26" target="_blank" rel="noopener">Get The Signal free</a></p>
       </div>
       <p class="note">
-        Rather read first? <a href="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-11.html">Read Issue 11 free</a>.
+        Rather read first? <a href="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-16.html">Read Issue 16 free</a>.
         Back to <a href="../">the homepage</a>.
       </p>
     </main>
