@@ -17,7 +17,7 @@ A zero-dependency, single-file static site. Everything lives in `index.html` wit
 
 - Hero = The Signal, free (single CTA → `https://payhip.com/b/4tHmb`); upsell = $17 Field Kit `https://payhip.com/b/V472q`. Canonical funnel; do not link Signal to Gumroad.
 - Books live only in the Books section, below Signal
-- Shopify = primary store (dylan2045ad-store.myshopify.com); Payhip = Signal + Field Kit funnel; Gumroad/Ko-fi = secondary mirrors. GitHub Pages is canonical; Netlify updated at most monthly.
+- Payhip = primary store and the Signal + Field Kit funnel; Gumroad/Ko-fi = secondary mirrors. Shopify and Threads are retired (Dec 2026): do not link them from the site. GitHub Pages is canonical; Netlify updated at most monthly.
 - Suno is under Media (not a shop); aggregators are under Labs (not offers)
 - Footer links: Gumroad, Ko-fi (tips), YouTube, Site — nothing else
 - Email capture is a one-field Netlify form (`signal-list`), action=/thanks

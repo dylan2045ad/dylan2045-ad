@@ -44,6 +44,9 @@
         --muted: #c9d0ea;         --cyan-soft: #4deeff;         --magenta-soft: #ff7ae6;         --violet-soft: #b18cff;
       }
       * { box-sizing: border-box; }
+      a { color: var(--cyan-soft); text-underline-offset: 3px; }
+      a:hover, a:focus-visible { color: #fff; }
+      h2 { color: #fff; }
       html { scroll-behavior: smooth; }
       body {
         margin: 0;
@@ -60,10 +63,10 @@
         overflow: hidden;
         pointer-events: none;
         background:
-          radial-gradient(ellipse at 8% 0%, rgba(0, 234, 255, 0.45), transparent 42%),
-          radial-gradient(ellipse at 100% 8%, rgba(255, 43, 214, 0.42), transparent 40%),
-          radial-gradient(ellipse at 78% 100%, rgba(157, 91, 255, 0.5), transparent 46%),
-          radial-gradient(ellipse at 0% 90%, rgba(255, 176, 32, 0.38), transparent 42%),
+          radial-gradient(ellipse at 8% 0%, rgba(0, 234, 255, 0.14), transparent 42%),
+          radial-gradient(ellipse at 100% 8%, rgba(255, 43, 214, 0.12), transparent 40%),
+          radial-gradient(ellipse at 78% 100%, rgba(157, 91, 255, 0.16), transparent 46%),
+          radial-gradient(ellipse at 0% 90%, rgba(255, 176, 32, 0.08), transparent 42%),
           var(--bg);
       }
       .mesh span {
@@ -71,8 +74,8 @@
         width: 42vw;
         height: 42vw;
         border-radius: 50%;
-        filter: blur(30px);
-        opacity: 0.55;
+        filter: blur(70px);
+        opacity: 0.16;
         animation: drift 18s ease-in-out infinite alternate;
       }
       .mesh .c { background: #00eaff; top: -8%; left: -6%; }
@@ -146,10 +149,11 @@
       }
       @supports ((-webkit-background-clip: text) or (background-clip: text)) {
         h1 {
-          background: linear-gradient(100deg, #00eaff 0%, #9d5bff 42%, #ff2bd6 72%, #ffb020 100%);
+          background: linear-gradient(100deg, #7df3ff 0%, #c9b3ff 45%, #ff9be9 78%, #ffd27a 100%);
           -webkit-background-clip: text;
           background-clip: text;
           color: transparent;
+          text-shadow: none;
         }
       }
       time {
@@ -361,7 +365,6 @@
       .cta-also {
         color: var(--cyan-soft);
         font-weight: 700;
-        text-align: center;
         text-underline-offset: 3px;
       }
       .cta-also:hover, .cta-also:focus-visible { color: #fff; }
@@ -393,11 +396,11 @@
       .first-sale {
         margin-top: 24px;
         padding: 22px;
-        border: 1px solid rgba(255, 43, 214, 0.7);
+        border: 1px solid rgba(255, 43, 214, 0.45);
         border-radius: 16px;
         background: #0a1130;
       }
-      .first-sale h2 { margin: 0 0 8px; color: var(--magenta); }
+      .first-sale h2 { margin: 0 0 8px; color: var(--magenta-soft); }
       .first-sale p { margin: 0 0 14px; color: var(--muted); }
       .first-sale ol { margin: 0 0 14px; padding-left: 20px; color: var(--muted); }
       .first-sale .btn-m { min-height: 58px; font-size: 1.05rem; }
@@ -527,7 +530,7 @@
           <li><strong>$5/month:</strong> <a href="https://payhip.com/b/vcXbV" target="_blank" rel="noopener">Full Transmission</a> &mdash; the members' edition of The Signal. First 10 members: <strong>$2/month for as long as you stay subscribed</strong> with code FIRST10.</li>
           <li><strong>$3:</strong> <a href="https://ko-fi.com/dylan2045ad" target="_blank" rel="noopener">tip the desk on Ko-fi</a> &mdash; helps keep the free Signal free.</li>
         </ol>
-        <a class="btn-m" href="https://dylan2045ad-store.myshopify.com/collections/the-1-shop" target="_blank" rel="noopener">See all $1 tools</a>
+        <a class="btn-m" href="https://payhip.com/Dylan2045ad" target="_blank" rel="noopener">See all $1 tools</a>
       </section>
       <section class="podcast" id="audiobook" aria-labelledby="audiobook-label">
         <h2 id="audiobook-label">Free Audiobook — Abundance by 2045</h2>
@@ -547,31 +550,31 @@
         </p>
         <div class="shop-grid">
           <article class="dollar-card">
-            <img src="https://dylan2045ad-store.myshopify.com/cdn/shop/files/cover.jpg?v=1791772616&amp;width=1200" alt="False Friends: Words That Look the Same in English, Norwegian, German &amp; Dutch — and Mean Something Else (Watercolor Mini-Manga)" style="width:100%;height:auto;display:block;border-radius:12px;object-fit:cover" /><h3>False Friends: Words That Look the Same in English, Norwegian, German &amp; Dutch — and Mean Something Else (Watercolor Mini-Manga)</h3>
+            <h3>False Friends: Words That Look the Same in English, Norwegian, German &amp; Dutch — and Mean Something Else (Watercolor Mini-Manga)</h3>
             <p class="hook">Words that look the same in English, Norwegian, German and Dutch — and mean something else entirely.</p><p class="dollar">$4.00 USD</p>
 
-            <a class="btn-s" href="https://dylan2045ad-store.myshopify.com/products/false-friends-words-that-look-the-same-in-english-norwegian-german-dutch-and-mean-something-else-watercolor-mini-manga" target="_blank" rel="noopener" aria-label="Take a look at False Friends">Take a look</a>
+            <a class="btn-s" href="https://payhip.com/Dylan2045ad" target="_blank" rel="noopener" aria-label="Find False Friends on Payhip">Find it on Payhip</a>
           </article>
           <article class="dollar-card">            
-            <img src="https://dylan2045ad-store.myshopify.com/cdn/shop/files/same-ink-cover.jpg?v=1791772482&amp;width=1200" alt="Same Ink, Different Voice: 12 Characters Japanese and Mandarin Write the Same but Say Differently (Watercolor Mini-Manga)" style="width:100%;height:auto;display:block;border-radius:12px;object-fit:cover" /><h3>Same Ink, Different Voice: 12 Characters Japanese and Mandarin Write the Same but Say Differently (Watercolor Mini-Manga)</h3>
+            <h3>Same Ink, Different Voice: 12 Characters Japanese and Mandarin Write the Same but Say Differently (Watercolor Mini-Manga)</h3>
             <p class="hook">12 characters Japanese and Mandarin write the same but say differently.</p><p class="dollar">$4.00 USD</p>
 
-            <a class="btn-s" href="https://dylan2045ad-store.myshopify.com/products/same-ink-different-voice-12-characters-japanese-and-mandarin-write-the-same-but-say-differently-watercolor-mini-manga" target="_blank" rel="noopener" aria-label="Take a look at Same Ink, Different Voice">Take a look</a>
+            <a class="btn-s" href="https://payhip.com/Dylan2045ad" target="_blank" rel="noopener" aria-label="Find Same Ink, Different Voice on Payhip">Find it on Payhip</a>
           </article>
           <article class="dollar-card">
-            <img src="https://dylan2045ad-store.myshopify.com/cdn/shop/files/cover.png?v=1791941694&amp;width=1200" alt="Two Scripts, Two Sounds: A Manga Guide to Chinese" style="width:100%;height:auto;display:block;border-radius:12px;object-fit:cover" /><h3>Two Scripts, Two Sounds: A Manga Guide to Chinese</h3>
+            <h3>Two Scripts, Two Sounds: A Manga Guide to Chinese</h3>
             <p class="hook">Simplified vs Traditional, Mandarin vs Cantonese — who uses what, where.</p><p class="dollar">$2.00 USD</p>
             
-            <a class="btn-s" href="https://dylan2045ad-store.myshopify.com/products/two-scripts-two-sounds-a-manga-guide-to-chinese" target="_blank" rel="noopener" aria-label="Take a look at Two Scripts, Two Sounds">Take a look</a>
+            <a class="btn-s" href="https://payhip.com/Dylan2045ad" target="_blank" rel="noopener" aria-label="Find Two Scripts, Two Sounds on Payhip">Find it on Payhip</a>
           </article>
           
           
           
           <article class="dollar-card">
-            <img src="https://dylan2045ad-store.myshopify.com/cdn/shop/files/cover_30e0eb98-a51b-4276-9282-f09329a317c7.jpg?v=1791774874&amp;width=1200" alt="New York English: Quirky New York Words &amp; Icons in Japanese, Korean and Mandarin (Cyberpunk Watercolor Mini-Manga)" style="width:100%;height:auto;display:block;border-radius:12px;object-fit:cover" /><h3>New York English: Quirky New York Words &amp; Icons in Japanese, Korean and Mandarin (Cyberpunk Watercolor Mini-Manga)</h3>
+            <h3>New York English: Quirky New York Words &amp; Icons in Japanese, Korean and Mandarin (Cyberpunk Watercolor Mini-Manga)</h3>
             <p class="hook">Quirky New York words and icons, explained in Japanese, Korean and Mandarin.</p><p class="dollar">$2.00 USD</p>
 
-            <a class="btn-s" href="https://dylan2045ad-store.myshopify.com/products/new-york-english-quirky-new-york-words-icons-in-japanese-korean-and-mandarin-cyberpunk-watercolor-mini-manga" target="_blank" rel="noopener" aria-label="Take a look at New York English">Take a look</a>
+            <a class="btn-s" href="https://payhip.com/Dylan2045ad" target="_blank" rel="noopener" aria-label="Find New York English on Payhip">Find it on Payhip</a>
           </article>
         </div>
         <p class="shop-more">
@@ -586,7 +589,7 @@
         <p>For solo builders and small teams using AI APIs: map what depends on each vendor, what replaces it, and who can pause the workflow.</p>
         <p>The AI API Access-Cut Planning Kit includes eight fill-in planning files: portability ledger, permissions map, fallback matrix, kill-switch card, outcome-cost sheet, worksheets, a weekly decision page and an illustrative access-cut drill.</p>
         <p>Start with one dependency in the ledger. These are manual planning templates, not software or a guarantee of savings, security or uninterrupted access.</p>
-        <a class="cta-also" href="https://dylan2045ad-store.myshopify.com/collections/the-1-shop" target="_blank" rel="noopener">Browse the $1 Shop on Shopify</a>
+        <a class="cta-also" href="https://payhip.com/b/V472q" target="_blank" rel="noopener">Get the $17 Field Kit on Payhip</a>
         <p style="font-size:.9rem">Applicable taxes shown at checkout. Free Signal reading is optional; no free order required.</p>
       </section>
 
@@ -609,11 +612,6 @@
             <a class="btn-s" href="https://www.youtube.com/@dylan2045ad" target="_blank" rel="noopener" aria-label="Dylan From 2045 on YouTube">Watch on YouTube</a></article><article class="dollar-card"><h3>Suno</h3><p class="hook">My AI music — songs from 2045</p><a class="btn-s" href="https://suno.com/@dylan2045ad" target="_blank" rel="noopener" aria-label="Dylan From 2045 on Suno">Listen on Suno</a>
           </article>
           <article class="dollar-card">
-            <h3>Shopify</h3>
-            <p class="hook">The main store — The $1 Shop, the $17 AI Creator Field Kit, and something new every day.</p>
-            <a class="btn-s" href="https://dylan2045ad-store.myshopify.com" target="_blank" rel="noopener" aria-label="Dylan From 2045 on Shopify">Shop on Shopify</a>
-          </article>
-          <article class="dollar-card">
             <h3>Gumroad</h3>
             <p class="hook">The $1 micro-products, on Gumroad.</p>
             <a class="btn-s" href="https://dylan2045ad.gumroad.com" target="_blank" rel="noopener" aria-label="Dylan From 2045 on Gumroad">Shop on Gumroad</a>
@@ -629,7 +627,7 @@
             <a class="btn-s" href="https://payhip.com/Dylan2045ad" target="_blank" rel="noopener" aria-label="Dylan From 2045 on Payhip">Shop on Payhip</a>
           </article>
         </div>
-        <p class="shop-more">Follow along: <a href="https://www.instagram.com/dylan2045ad" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.threads.com/@dylan2045ad" target="_blank" rel="noopener">Threads</a> · <a href="https://www.youtube.com/@dylan2045ad" target="_blank" rel="noopener">YouTube</a> · <a href="https://suno.com/@dylan2045ad" target="_blank" rel="noopener">Suno</a></p>
+        <p class="shop-more">Follow along: <a href="https://www.instagram.com/dylan2045ad" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@dylan2045ad" target="_blank" rel="noopener">YouTube</a> · <a href="https://suno.com/@dylan2045ad" target="_blank" rel="noopener">Suno</a></p>
       </section>
           <section class="shop" id="collect" aria-labelledby="collect-label">       <h2 id="collect-label">Collect — NFTs &amp; the coin</h2>       <p class="shop-lead">The DYL2045AD Genesis NFT collection and the $DYL2045AD community meme coin — both on Solana.</p>       <div class="shop-grid">         <article class="dollar-card">           <h3>DYL2045AD Genesis Collection — NFTs</h3>           <p class="hook">Three-piece companion art collection for $DYL2045AD: The Street Portrait, The Emblem, The Circuit Visage. Minted on Solana via LaunchMyNFT. Community art — not an investment, no returns promised.</p>           <a class="btn-s" href="https://launchmynft.io/collections/92DCuDpeJuMdRbViCUwRujn1QnBbSpNpth94F4KBSGHB/r5jCPHktSD8rSiTKMlaK" target="_blank" rel="noopener" aria-label="DYL2045AD Genesis Collection on LaunchMyNFT">View the collection</a>         </article>         <article class="dollar-card">           <h3>$DYL2045AD — the Dylan From 2045 coin</h3>           <p class="hook">Community meme coin on Solana (pump.fun). Mint: 9scJZAff1X2qC5AsCyDAp3yqFa1kTGfhTQptzJappump. A meme coin — it can go to zero; never spend what you can't laugh off.</p>           <a class="btn-s" href="https://pump.fun/coin/9scJZAff1X2qC5AsCyDAp3yqFa1kTGfhTQptzJappump" target="_blank" rel="noopener" aria-label="$DYL2045AD on pump.fun">View on pump.fun</a>         </article>       </div>     </section>     <section class="archive-wrap" aria-labelledby="archive-label">
         <h2 id="archive-label">Archive</h2>
@@ -680,13 +678,11 @@
       <a href="sponsor.html">Sponsor</a>
       <a href="membership/">Membership</a>
       <a href="tools/">AI Tools Directory</a>
-      <a href="https://dylan2045ad-store.myshopify.com" target="_blank" rel="noopener">Shopify</a>
       <a href="https://dylan2045ad.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
       <a href="https://ko-fi.com/dylan2045ad" target="_blank" rel="noopener">Ko-fi</a>
       <a href="https://payhip.com/Dylan2045ad" target="_blank" rel="noopener">Payhip</a>
       <a href="https://www.youtube.com/@dylan2045ad" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.instagram.com/dylan2045ad" target="_blank" rel="noopener">Instagram</a>
-      <a href="https://www.threads.com/@dylan2045ad" target="_blank" rel="noopener">Threads</a>
       <a href="https://suno.com/@dylan2045ad" target="_blank" rel="noopener">Suno</a><a href="https://github.com/dylan2045ad/dylan2045-ad" target="_blank" rel="noopener">GitHub</a>
       <span>Watch → Custom → Releases for each new issue.</span>
     </footer>
