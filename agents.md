@@ -9,16 +9,13 @@ Dylan From 2045 is an AI-native creator business run by Dylan Francis Jones with
 
 ## Stores
 
-- Shopify: https://dylan2045ad-store.myshopify.com
+- Payhip (primary): https://payhip.com/Dylan2045ad
 - Machine-readable catalog: https://dylan2045ad.github.io/dylan2045-ad/catalog.json
 - Gumroad: https://dylan2045ad.gumroad.com
 - Ko-fi: https://ko-fi.com/dylan2045ad
-- Payhip: https://payhip.com/Dylan2045ad
 
 ## Agent shopping pointers
 
-- Shopify agent guide: https://dylan2045ad-store.myshopify.com/agents.md
-- Shopify UCP profile: https://dylan2045ad-store.myshopify.com/.well-known/ucp.json
 - Buyer approval is always required before any purchase. No unattended buying.
 
 ## Public contact
