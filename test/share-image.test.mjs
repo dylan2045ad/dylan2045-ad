@@ -30,12 +30,12 @@ it("share image tags use the latest release's existing cover", () => {
 
 it("no-JavaScript hero shows the approved Signal landing copy", () => {
   assert.ok(html.includes(`id="issue-no">Issue ${number}</p>`));
-  assert.ok(html.includes('id="issue-title">The Signal: a clear look at what AI changes next</h1>'));
-  assert.ok(html.includes("Read the latest issue of The Signal for free. Issue 11 looks at AI agents, security, and the systems people depend on."));
+  assert.ok(html.includes(`id="issue-title">${latest.title}</h1>`));
+  assert.ok(html.split('id="issue-teaser">')[1].split("</p>")[0].includes(latest.teaser));
   assert.ok(html.includes(`id="issue-date" datetime="${latest.date}"`));
   assert.match(html, new RegExp(`id="issue-cover"\\s+src="${latest.cover.replaceAll(".", "\\.")}"`));
   const href = html.match(/<a\b[^>]*id="cta-free"[^>]*href="([^"]+)"/i)?.[1];
-  assert.equal(href, "https://payhip.com/b/4tHmb");
+  assert.equal(href, latest.page || latest.url);
   assert.ok(html.includes(`Read Issue ${number} free</a>`));
   const kit = html.match(/<a\b[^>]*id="cta-kit"[^>]*href="([^"]+)"/i)?.[1];
   assert.equal(kit, "https://payhip.com/b/V472q");

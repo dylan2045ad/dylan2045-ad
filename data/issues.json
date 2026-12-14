@@ -7,6 +7,24 @@
   },
   "issues": [
     {
+      "number": 19,
+      "title": "The Agent Gets an Inbox",
+      "date": "2026-12-14",
+      "teaser": "An AI agent can now receive an assignment by email and pass it on. Who checks the work before it hits send? This week, four stories from Futurenomics explore where human judgment matters most.",
+      "cover": "signal-issue-19-cover.jpg",
+      "page": "signal-issue-19.html",
+      "url": "https://payhip.com/b/4tHmb"
+    },
+    {
+      "number": 18,
+      "title": "The Long Leash",
+      "date": "2026-12-12",
+      "teaser": "How long should you let an AI work on its own? Two new systems offer different answers.",
+      "cover": "signal-issue-18-cover.jpg",
+      "page": "signal-issue-18.html",
+      "url": "https://payhip.com/b/4tHmb"
+    },
+    {
       "number": 16,
       "title": "The Labeler and the Installer",
       "date": "2026-11-25",

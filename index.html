@@ -5,28 +5,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <script data-goatcounter="https://dylan2045ad.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-    <title>The Signal — Issue 16: The Labeler and the Installer | Dylan from 2045</title>
+    <title>The Signal — Issue 19: The Agent Gets an Inbox | Dylan from 2045</title>
     <meta
       name="description"
       content="AI-native creator tools, watercolor manga language guides, the Futurenomics AI news podcast, long-form articles, and the free Signal newsletter — Dylan From 2045."
     />
         <link rel="canonical" href="https://dylan2045ad.github.io/dylan2045-ad/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="The Signal — Issue 16: The Labeler and the Installer" />
+    <meta property="og:title" content="The Signal — Issue 19: The Agent Gets an Inbox" />
     <meta
       property="og:description"
-      content="The Signal Issue 16: The Labeler and the Installer. Amazon showed that AI agents found a zero-day in a medical labeling tool in about 11 minutes. Then CISA added a Drupal installer flaw that was already being used on live sites a day after the patch."
+      content="The Signal Issue 19: The Agent Gets an Inbox. An AI agent can now receive an assignment by email and pass it on. Who checks the work before it hits send? This week, four stories from Futurenomics explore where human judgment matters most."
     />
     <meta
       property="og:image"
-      content="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-16-cover-og.jpg"
+      content="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-19-cover.jpg"
     />
     
 <meta property="og:image:width" content="1200" />
     
 <meta property="og:image:height" content="630" />
     
-<meta name="twitter:image" content="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-16-cover-og.jpg" />
+<meta name="twitter:image" content="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-19-cover.jpg" />
 
 
 
@@ -489,26 +489,26 @@
       <header class="hero">
         <div class="intro">
           <p class="kicker">The Signal</p>
-          <p class="issue-no" id="issue-no">Issue 16</p>
-          <h1 id="issue-title">The Signal: a clear look at what AI changes next</h1>
-          <time id="issue-date" datetime="2026-11-25">November 25, 2026</time>
+          <p class="issue-no" id="issue-no">Issue 19</p>
+          <h1 id="issue-title">The Agent Gets an Inbox</h1>
+          <time id="issue-date" datetime="2026-12-14">December 14, 2026</time>
         </div>
         <figure class="cover">
           <img
             id="issue-cover"
-            src="signal-issue-16-cover.jpg"
-            alt="The Signal Issue 16: The Labeler and the Installer"
+            src="signal-issue-19-cover.jpg"
+            alt="The Signal Issue 19: The Agent Gets an Inbox"
           />
         </figure>
         <div class="pitch">
           <p class="teaser" id="issue-teaser">
-            Amazon showed that AI agents found a zero-day in a medical labeling tool in about 11 minutes. Then CISA added a Drupal installer flaw that was already being used on live sites a day after the patch.
+            An AI agent can now receive an assignment by email and pass it on. Who checks the work before it hits send? This week, four stories from Futurenomics explore where human judgment matters most.
           </p>
           <div class="ctas">
-            <a class="btn-m" id="cta-free" href="signal-issue-16.html">Read Issue 16 free</a>
+            <a class="btn-m" id="cta-free" href="signal-issue-19.html">Read Issue 19 free</a>
             <a class="btn-c" id="cta-kit" href="https://payhip.com/b/V472q" target="_blank" rel="noopener">Want practical tools for your own work? Explore the $17 Field Kit</a>
           </div>
-          <p class="cta-also">Previous issue: <a href="signal-issue-14.html">Issue 14 — The Week the Machines Got Receipts</a></p>
+          <p class="cta-also">Previous issue: <a id="previous-issue" href="signal-issue-18.html">Issue 18 — The Long Leash</a></p>
           <section aria-labelledby="ladder-heading">
             <h2 id="ladder-heading">From the brief to your plan</h2>
             <p><a href="https://payhip.com/b/4tHmb" target="_blank" rel="noopener" style="color:#4deeff">The Signal</a> is the free weekly brief. The Field Kit is the paid set of manual planning templates: map your AI dependencies, choose fallbacks, and write down who can pause a workflow.</p>
@@ -741,12 +741,21 @@
         dateNode.dateTime = latest.date || "";
         dateNode.hidden = !prettyDate;
 
-        const cover = safeUrl(latest.cover);
+        document.getElementById("issue-title").textContent = title;
+        document.getElementById("issue-teaser").textContent = latest.teaser || "";
+        fillLink(document.getElementById("cta-free"), latest.page || latest.url, "Read Issue " + number + " free");
+        const previous = issues[1];
+        if (previous) {
+          fillLink(document.getElementById("previous-issue"), previous.page || previous.url,
+            "Issue " + previous.number + " — " + previous.title);
+        }
+
         const image = document.getElementById("issue-cover");
-        if (cover && image) {
-          const current = typeof image.getAttribute === "function" ? image.getAttribute("src") : image.src;
-          if (!current || current === "og-image.png") image.src = cover;
-          if (!image.alt) image.alt = "The Signal Issue " + number + " cover: " + title;
+        const cover = safeUrl(latest.cover);
+        image.hidden = !cover;
+        if (cover) {
+          image.src = cover;
+          image.alt = "The Signal Issue " + number + ": " + title;
         }
 
         fillLink(
