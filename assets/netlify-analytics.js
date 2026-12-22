@@ -30,7 +30,7 @@
       const v = source.searchParams.get(k);
       if (v && /^[a-zA-Z0-9_-]{1,80}$/.test(v)) page.searchParams.set(k,v);
     }
-    tag('config',id,{page_location:page.href,allow_google_signals:false,allow_ad_personalization_signals:false});
+    tag('config',id,{page_location:page.href,cookie_domain:'none',allow_google_signals:false,allow_ad_personalization_signals:false});
     document.addEventListener('click',e=>{
       const link=e.target.closest('a[href]');
       if (!link || !active) return;
