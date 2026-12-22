@@ -7,6 +7,15 @@
   },
   "issues": [
     {
+      "number": 20,
+      "title": "AI, Legally Dynamite",
+      "date": "2026-12-19",
+      "teaser": "Who pays when a frontier AI system causes harm? Issue 20 looks at a legal argument about liability and what it could mean for the cost of building AI.",
+      "cover": "signal-issue-20-cover.jpg",
+      "page": "signal-issue-20.html",
+      "url": "https://payhip.com/b/4tHmb"
+    },
+    {
       "number": 19,
       "title": "The Agent Gets an Inbox",
       "date": "2026-12-14",
