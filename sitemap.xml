@@ -18,9 +18,7 @@
   <url>
     <loc>https://dylan2045ad.github.io/dylan2045-ad/membership/</loc>
   </url>
-  <url>
-    <loc>https://dylan2045ad.github.io/dylan2045-ad/tools/</loc>
-  </url>
+
   <url>
     <loc>https://dylan2045ad.github.io/dylan2045-ad/newsletter/</loc>
   </url>
@@ -50,4 +48,8 @@
   <url><loc>https://dylan2045ad.github.io/dylan2045-ad/signal-issue-13.html</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://dylan2045ad.github.io/dylan2045-ad/signal-issue-14.html</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://dylan2045ad.github.io/dylan2045-ad/signal-issue-16.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://dylan2045ad.github.io/dylan2045-ad/grokipedia/</loc></url>
+  <url><loc>https://dylan2045ad.github.io/dylan2045-ad/signal-issue-18.html</loc></url>
+  <url><loc>https://dylan2045ad.github.io/dylan2045-ad/signal-issue-19.html</loc></url>
+  <url><loc>https://dylan2045ad.github.io/dylan2045-ad/signal-issue-20.html</loc></url>
 </urlset>
