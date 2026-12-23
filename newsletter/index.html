@@ -56,12 +56,14 @@
       .micro { color: #8a8fa8; font-size: 0.8rem; }
       .hidden-field { display: none; }
       a { color: #4deeff; }
+      form { display: none; }
+      html.signup-host form { display: flex; }
     </style>
   <meta name="description" content="Get The Signal free by email. Dylan From 2045 explains how AI agents change work, costs and decisions for creators and small teams.">
 <meta property="og:title" content="Get The Signal free | Dylan From 2045">
 <meta property="og:description" content="Get The Signal free by email. Dylan From 2045 explains how AI agents change work, costs and decisions for creators and small teams.">
 <meta property="og:url" content="https://dylan2045ad.github.io/dylan2045-ad/newsletter/">
-<script defer src="/assets/netlify-analytics.js"></script>
+<script defer src="../assets/netlify-analytics.js"></script>
 </head>
   <body>
     <main class="wrap">
@@ -70,17 +72,36 @@
         <h1>Get The Signal free</h1>
         <p class="note">
           A concise weekly brief on the agent economy, creator systems, and the
-          decisions worth making before the crowd arrives. Latest: Issue 15, The
-          Clock and the Key.
+          decisions worth making before the crowd arrives. Latest: Issue 20, AI, Legally Dynamite.
         </p>
       </div>
-      <div class="card">
-        <a class="btn" href="https://payhip.com/b/4tHmb" target="_blank" rel="noopener">Get The Signal free</a>
-        <p class="micro">Claim the free Signal on Payhip to join the list. One email a week. Unsubscribe anytime.</p>
+      <div class="card" id="signup">
+        <noscript>Enable JavaScript to open the signup form, or read the issue below.</noscript>
+        <form name="signal-newsletter" method="POST" data-netlify="true" action="/newsletter/thanks/">
+          <input type="hidden" name="form-name" value="signal-newsletter">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <label class="consent"><input type="checkbox" name="consent" value="yes" required>
+            I want to receive The Signal by email once a week. I can unsubscribe anytime.</label>
+          <button class="btn" type="submit">Subscribe free</button>
+        </form>
+        <script>
+          if (location.hostname === 'dylan2045ad.github.io') {
+            const form = document.forms['signal-newsletter'];
+            const link = document.createElement('a');
+            link.className = 'btn';
+            link.href = 'https://dylan2045-ad.netlify.app/newsletter/#signup';
+            link.textContent = 'Open the signup form';
+            form.replaceWith(link);
+            if (location.hash === '#signup') {
+              location.replace('https://dylan2045-ad.netlify.app' + '/newsletter/#signup');
+            }
+          } else { document.documentElement.classList.add('signup-host'); }
+        </script>
       </div>
       <p class="note">
-        Rather read first? <a href="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-11.html">Read Issue 11 free</a>.
-        Back to <a href="../">the homepage</a>.
+        Rather read first? <a href="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-20.html">Read Issue 20 free</a>.
+        <a href="../go/">Quick links</a> · Back to <a href="../">the homepage</a>.
       </p>
     </main>
   </body>
