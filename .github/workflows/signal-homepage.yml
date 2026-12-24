@@ -1,0 +1,39 @@
+name: Sync weekly Signal homepage
+on:
+  schedule:
+    - cron: '17 15 * * 5'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/signal-homepage.yml'
+      - 'signal-issue-*.html'
+      - 'signal-issue-*-cover*'
+permissions:
+  contents: write
+concurrency:
+  group: signal-homepage
+  cancel-in-progress: false
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Update the featured issue and archive
+        run: |
+          node scripts/sync-signal.mjs
+          git add -- index.html data/issues.json
+          for file in signal-issue-*-cover-embedded.*; do
+            if [[ -f "$file" && "$file" =~ ^signal-issue-[0-9]+-cover-embedded\.(jpeg|png|webp)$ ]]; then
+              git add -- "$file"
+            fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync homepage with the latest published Signal issue"
+          git push origin HEAD:main
