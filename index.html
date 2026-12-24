@@ -20,14 +20,14 @@
     />
     <meta
       property="og:image"
-      content="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-21-cover-og.jpg"
+      content="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-21-cover-portrait.jpg"
     />
     
-<meta property="og:image:width" content="1200" />
+
     
-<meta property="og:image:height" content="630" />
+
     
-<meta name="twitter:image" content="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-21-cover-og.jpg" />
+<meta name="twitter:image" content="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-21-cover-portrait.jpg" />
 
 
 
@@ -222,6 +222,13 @@
         border-radius: 22px;
         background: linear-gradient(135deg, #00eaff, #9d5bff, #ff2bd6, #ffb020);
         box-shadow: 0 0 46px rgba(0, 234, 255, 0.28), 0 0 80px rgba(255, 43, 214, 0.22);
+      }
+      /* Exclude the phone's scroll indicator from the Issue 21 screenshot. */
+      .cover img[src$="signal-issue-21-cover-portrait.jpg"] {
+        aspect-ratio: 1090 / 1351;
+        object-fit: cover;
+        object-position: left center;
+        max-height: none;
       }
       .cover img {
         display: block;
@@ -474,7 +481,7 @@
         <figure class="cover">
           <img
             id="issue-cover"
-            src="signal-issue-21-cover.jpg"
+            src="signal-issue-21-cover-portrait.jpg"
             alt="The Signal Issue 21: The 3D Blind Spot"
           />
         </figure>
