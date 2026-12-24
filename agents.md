@@ -5,7 +5,7 @@ Dylan From 2045 is an AI-native creator business run by Dylan Francis Jones with
 ## Start here
 
 1. Free Signal newsletter: https://payhip.com/b/4tHmb
-2. The AI Creator Field Kit ($17): https://payhip.com/b/V472q
+2. Signal Expansion Field Kit ($17): https://payhip.com/b/V472q
 
 ## Stores
 

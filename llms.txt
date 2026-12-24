@@ -35,7 +35,7 @@
 - The AI Handoff Receipt Card — Prove What Was Sent, What Arrived, What Is Still Open — $1
 - The AI Demo Data Card — $1
 - The AI Review Ask Card — Ask for an Honest Review, Without Pressure — $1
-- Field Kit Bundle: The AI Creator Field Kit + The AI Error Message Card — $17
+- Field Kit Bundle: Signal Expansion Field Kit + The AI Error Message Card — $17
 - The AI Lighting Brief Card — Put the Light Where You Mean It — $1
 - The AI Error Message Card — Turn a Cryptic Error Into the Next Clear Step — $1
 - The AI Empty-State Card — Turn "Nothing Here" Into a Clear Next Step — $1
@@ -110,7 +110,7 @@
 - The Show Notes Card — Turn a Recording Into Notes People Actually Read — $1
 - The AI Spreadsheet Formula Card — Turn “What I Need” Into a Formula That Works — $1
 - The Screenshot-to-Bug Report Card — $1
-- The AI Creator Field Kit — $17
+- The Signal Expansion Field Kit: AI API Portability, Fallback & Kill-Switch Templates — $17
 - Polyglot Starter Bundle: False Friends (NO/DE/NL + ES/PT) + Kanji/Hanzi Manga — $9
 - AI Workflow Starter Pack — From Raw Research to a Publishable Brief — $10
 - False Friends: Words That Look the Same in English, Norwegian, German & Dutch — and Mean Something Else (Watercolor Mini-Manga) — $4
@@ -243,7 +243,7 @@
 - The Signal — free weekly brief. Signup details — https://dylan2045ad.github.io/dylan2045-ad/newsletter/
 - Latest issue: Issue 20, AI, Legally Dynamite (December 19, 2026) — https://dylan2045ad.github.io/dylan2045-ad/signal-issue-20.html
 - Previous issue: Issue 19, The Agent Gets an Inbox — https://dylan2045ad.github.io/dylan2045-ad/signal-issue-19.html
-- The AI Creator Field Kit — $17 (Payhip): https://payhip.com/b/V472q
+- Signal Expansion Field Kit — $17 (Payhip): https://payhip.com/b/V472q
 - Agent Commerce Readiness Check (Free, 5 Points) — five pass-or-fail checks for whether an AI agent can find your products and buy them: UCP discovery profile (/.well-known/ucp), machine-readable catalog (products.json + structured data), llms.txt + agent knowledge base, a /buy link that lands in checkout, and agent purchase with buyer approval. Free download (Payhip): https://payhip.com/b/oaw0C — summary page: https://dylan2045ad.github.io/dylan2045-ad/readiness-check.html
 
 ## Site
