@@ -9,7 +9,7 @@
     <title>The Signal — Issue 21: The 3D Blind Spot | Dylan from 2045</title>
     <meta
       name="description"
-      content="AI-native creator tools, watercolor manga language guides, the Futurenomics AI news podcast, long-form articles, and the free Signal newsletter — Dylan From 2045."
+      content="Explore higher dimensions, alien civilizations and AI with Dylan from 2045. Watch the Instagram Reels, read The Signal and listen to Futurenomics."
     />
         <link rel="canonical" href="https://dylan2045ad.github.io/dylan2045-ad/" />
     <meta property="og:type" content="website" />
@@ -412,6 +412,29 @@
       .first-sale p { margin: 0 0 14px; color: var(--muted); }
       .first-sale ol { margin: 0 0 14px; padding-left: 20px; color: var(--muted); }
       .first-sale .btn-m { min-height: 58px; font-size: 1.05rem; }
+      .routes, .channels { display:flex; flex-wrap:wrap; gap:6px 18px; align-items:center }
+      .routes { margin:-14px 0 20px; border-bottom:1px solid #344064 }
+      .routes a, .channels a { display:inline-flex; align-items:center; min-height:44px; color:#9bf6ff; font-weight:700; text-decoration:none }
+      .routes a:hover, .channels a:hover { text-decoration:underline }
+      .routes a:first-child { color:#ff9deb }
+      .picks { margin:36px 0 20px }
+      .picks h2 { margin:0 0 16px; font-size:clamp(1.35rem,3vw,2rem) }
+      .stories { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px }
+      .stories a { padding:18px; border:1px solid #475782; border-radius:16px; background:linear-gradient(145deg,#192451,#0a102e); color:white; text-decoration:none; display:flex; flex-direction:column; gap:14px; line-height:1.35 }
+      .stories a:first-child { background:linear-gradient(145deg,#411951,#121538); border-color:#d65fae }
+      .stories span { color:#a2f8ff; font-size:.75rem; text-transform:uppercase; letter-spacing:.08em }
+      .stories strong { font-size:1.1rem }
+      .stories small { margin-top:auto; color:#ffb6ef }
+      .stories a:hover, .stories a:focus-visible { border-color:#00eaff }
+      .channels { margin:18px 0 }
+      @media(max-width:850px) { .stories { grid-template-columns:repeat(2,minmax(0,1fr)) } }
+      @media(max-width:560px) {
+        .routes { gap:0 14px; font-size:.89rem }
+        .stories { grid-template-columns:1fr }
+        .stories a { gap:6px; padding:15px }
+        .hero { grid-template-columns:minmax(0,1fr) }
+        .hero .cover { width:min(62vw,240px) }
+      }
     </style>
     <script type="application/ld+json">
 {
@@ -471,7 +494,10 @@
     </div>
     <div class="wrap">
       <p class="byline">Dylan from 2045</p>
-      <header class="hero">
+      <nav class="routes" aria-label="Explore Dylan from 2045">
+        <a href="#instagram">Reels</a><a href="#signal">The Signal</a><a href="#podcast">Podcast</a><a href="#platforms">Platforms</a><a href="#start-here">Shop</a>
+      </nav>
+      <header class="hero" id="signal">
         <div class="intro">
           <p class="kicker">The Signal</p>
           <p class="issue-no" id="issue-no">Issue 21</p>
@@ -491,27 +517,44 @@
           </p>
           <div class="ctas">
             <a class="btn-m" id="cta-free" href="signal-issue-21.html">Read Issue 21 free</a>
-            <a class="btn-c" id="cta-kit" href="https://payhip.com/b/V472q" target="_blank" rel="noopener">Want practical tools for your own work? Explore the $17 Field Kit</a>
+            <a class="btn-c" href="https://www.instagram.com/reel/Dgoj0a-BQpx/" target="_blank" rel="noopener">Watch the 11D Reel ↗</a>
           </div>
           <p class="cta-also">Previous issue: <a id="previous-issue" href="signal-issue-20.html">Issue 20 — AI, Legally Dynamite</a></p>
-          <section aria-labelledby="ladder-heading">
-            <h2 id="ladder-heading">From the brief to your plan</h2>
-            <p><a href="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-21.html" target="_blank" rel="noopener" style="color:#4deeff">The Signal</a> is the free weekly brief. The Field Kit is the paid set of manual planning templates: map your AI dependencies, choose fallbacks, and write down who can pause a workflow.</p>
-            <p>Start free, or go straight to the kit. No free order required.</p>
-            <a class="cta-also" href="https://dylan2045ad.github.io/dylan2045-ad/newsletter/"
-              target="_blank" rel="noopener">Get The Signal free</a>
-          </section>
+          <p class="cta-also"><a href="https://dylan2045ad.github.io/dylan2045-ad/newsletter/" target="_blank" rel="noopener">Get The Signal every week</a></p>
         </div>
       </header>
 
+      <section class="picks" id="instagram" aria-labelledby="picks-heading">
+        <h2 id="picks-heading">From Instagram · @dylan2045ad</h2>
+        <div class="stories">
+          <a href="https://www.instagram.com/reel/Dgoj0a-BQpx/" target="_blank" rel="noopener"><span>01 · Dimensions</span><strong>Could AI show us 11 dimensions?</strong><small>Watch Reel ↗</small></a>
+          <a href="https://www.instagram.com/reel/DgvGbiDBKDk/" target="_blank" rel="noopener"><span>02 · First contact</span><strong>Why would aliens pass Earth by?</strong><small>Watch Reel ↗</small></a>
+          <a href="https://www.instagram.com/reel/DgtoPXSioy9/" target="_blank" rel="noopener"><span>03 · Dark Forest</span><strong>Could self-replicating probes find us?</strong><small>Watch Reel ↗</small></a>
+          <a href="https://www.instagram.com/p/DhKAvVPDR3u/" target="_blank" rel="noopener"><span>04 · Voyager 1</span><strong>What if the silence was a message?</strong><small>Read the thought experiment ↗</small></a>
+        </div>
+      </section>
+      <nav class="channels" id="platforms" aria-label="All platforms">
+        <a href="https://www.instagram.com/dylan2045ad" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.threads.com/@dylan2045ad" target="_blank" rel="noopener">Threads</a>
+        <a href="https://www.facebook.com/1381664138370004" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.linkedin.com/in/dylan-v-153681439" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.youtube.com/@dylan2045ad" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://suno.com/@dylan2045ad" target="_blank" rel="noopener">Suno</a>
+        <a href="https://dylan2045ad.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
+        <a href="https://ko-fi.com/dylan2045ad" target="_blank" rel="noopener">Ko-fi</a>
+        <a href="https://payhip.com/Dylan2045ad" target="_blank" rel="noopener">Payhip</a>
+        <a href="https://github.com/dylan2045ad/dylan2045-ad" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://x.com/dylan2045ad" target="_blank" rel="noopener">X</a> <a href="https://open.spotify.com/show/4fRcVeqEd2lLu9o3M3dzvN" target="_blank" rel="noopener">Spotify</a> <a href="https://dylan2045ad-store.myshopify.com/" target="_blank" rel="noopener">Shopify</a>
+      </nav>
+
       <section class="first-sale" id="start-here" aria-labelledby="first-sale-heading">
-        <h2 id="first-sale-heading">Start free. Pay $1 when it helps. Go deeper when you're ready.</h2>
+        <h2 id="first-sale-heading">Creator tools and free downloads</h2>
         <ol>
           <li><strong>Free:</strong> read <a href="https://dylan2045ad.github.io/dylan2045-ad/signal-issue-21.html" target="_blank" rel="noopener">The Signal</a> (no card needed).</li>
           <li><strong>Free:</strong> listen to <a href="https://payhip.com/b/NrLQ4" target="_blank" rel="noopener">Abundance by 2045</a>, the free audiobook (~38 min MP3).</li>
           <li><strong>$1:</strong> pick a small tool for one specific job &mdash; 60+ in the shop.</li>
           <li><strong>$9:</strong> <a href="https://payhip.com/b/0Xftb" target="_blank" rel="noopener">THE $1 SHOP BUNDLE</a> &mdash; all 10 original $1 tools in one ZIP.</li>
-          <li><strong>$17:</strong> <a href="https://payhip.com/b/V472q" target="_blank" rel="noopener">the Field Kit</a>, eight fill-in files for your full AI fallback plan. See it <a href="https://dylan2045ad.github.io/dylan2045-ad/field-kit.html">demonstrated first</a>.</li>
+          <li><strong>$17:</strong> <a id="cta-kit" href="https://payhip.com/b/V472q" target="_blank" rel="noopener">the Field Kit</a>, eight fill-in files for your full AI fallback plan. See it <a href="https://dylan2045ad.github.io/dylan2045-ad/field-kit.html">demonstrated first</a>.</li>
           <li><strong>$3:</strong> <a href="https://ko-fi.com/dylan2045ad" target="_blank" rel="noopener">tip the desk on Ko-fi</a> &mdash; helps keep the free Signal free.</li>
         </ol>
         <a class="btn-m" href="https://payhip.com/Dylan2045ad" target="_blank" rel="noopener">See all $1 tools</a>
@@ -588,7 +631,7 @@
 </section>
       <section class="shop" id="stores" aria-labelledby="stores-label">
         <h2 id="stores-label">Watch, listen, shop — everywhere</h2>
-        <p class="shop-lead">The same Dylan From 2045 tools and shows, on whichever platform you like best.</p>
+        <p class="shop-lead">Listen to Futurenomics on <a href="https://open.spotify.com/show/4fRcVeqEd2lLu9o3M3dzvN" target="_blank" rel="noopener">Spotify</a> or browse creator tools on <a href="https://dylan2045ad-store.myshopify.com/" target="_blank" rel="noopener">Shopify</a>.</p>
         <div class="shop-grid">
           <article class="dollar-card">
             <h3>YouTube</h3>
@@ -611,7 +654,7 @@
             <a class="btn-s" href="https://payhip.com/Dylan2045ad" target="_blank" rel="noopener" aria-label="Dylan From 2045 on Payhip">Shop on Payhip</a>
           </article>
         </div>
-        <p class="shop-more">Follow along: <a href="https://www.instagram.com/dylan2045ad" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.youtube.com/@dylan2045ad" target="_blank" rel="noopener">YouTube</a> · <a href="https://suno.com/@dylan2045ad" target="_blank" rel="noopener">Suno</a> · <a href="https://www.threads.com/@dylan2045ad" target="_blank" rel="noopener">Threads</a> · <a href="https://www.linkedin.com/in/dylan-v-153681439" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.facebook.com/1381664138370004" target="_blank" rel="noopener">Facebook</a> · <a href="https://dylan2045ad.substack.com/" target="_blank" rel="noopener">Substack</a></p>
+        <p class="shop-more"><a href="#platforms">All platforms ↑</a></p>
       </section>
           <section class="shop" id="collect" aria-labelledby="collect-label">       <h2 id="collect-label">Collect — NFTs &amp; the coin</h2>       <p class="shop-lead">The DYL2045AD Genesis NFT collection and the $DYL2045AD community meme coin — both on Solana.</p>       <div class="shop-grid">         <article class="dollar-card">           <h3>DYL2045AD Genesis Collection — NFTs</h3>           <p class="hook">Three-piece companion art collection for $DYL2045AD: The Street Portrait, The Emblem, The Circuit Visage. Minted on Solana via LaunchMyNFT. Community art — not an investment, no returns promised.</p>           <a class="btn-s" href="https://launchmynft.io/collections/92DCuDpeJuMdRbViCUwRujn1QnBbSpNpth94F4KBSGHB/r5jCPHktSD8rSiTKMlaK" target="_blank" rel="noopener" aria-label="DYL2045AD Genesis Collection on LaunchMyNFT">View the collection</a>         </article>         <article class="dollar-card">           <h3>$DYL2045AD — the Dylan From 2045 coin</h3>           <p class="hook">Community meme coin on Solana (pump.fun). Mint: 9scJZAff1X2qC5AsCyDAp3yqFa1kTGfhTQptzJappump. A meme coin — it can go to zero; never spend what you can't laugh off.</p>           <a class="btn-s" href="https://pump.fun/coin/9scJZAff1X2qC5AsCyDAp3yqFa1kTGfhTQptzJappump" target="_blank" rel="noopener" aria-label="$DYL2045AD on pump.fun">View on pump.fun</a>         </article>       </div>     </section>     <section class="archive-wrap" aria-labelledby="archive-label">
         <h2 id="archive-label">Archive</h2>
@@ -670,7 +713,7 @@
       <a href="https://www.threads.com/@dylan2045ad" target="_blank" rel="noopener">Threads</a>
       <a href="https://www.linkedin.com/in/dylan-v-153681439" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://www.facebook.com/1381664138370004" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://dylan2045ad.substack.com/" target="_blank" rel="noopener">Substack</a>
+      <a href="https://x.com/dylan2045ad" target="_blank" rel="noopener">X</a>
       <a href="https://suno.com/@dylan2045ad" target="_blank" rel="noopener">Suno</a><a href="https://github.com/dylan2045ad/dylan2045-ad" target="_blank" rel="noopener">GitHub</a>
       <span>Watch → Custom → Releases for each new issue.</span>
     </footer>
