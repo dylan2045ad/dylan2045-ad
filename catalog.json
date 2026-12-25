@@ -1,8 +1,8 @@
 {
   "name": "Dylan From 2045 catalog",
   "source": "https://dylan2045ad-store.myshopify.com",
-  "generated_at": "2026-12-25T04:32:27.211345+00:00",
-  "product_count": 190,
+  "generated_at": "2026-12-25T04:38:31.450105+00:00",
+  "product_count": 193,
   "currency": "USD",
   "products": [
     {
@@ -1904,6 +1904,42 @@
       "shopify_product_id": "gid://shopify/Product/9403770503339",
       "shopify_variant_id": "gid://shopify/ProductVariant/49639531839659",
       "handle": "launch-lab-bundle-plan-a-launch-and-measure-the-first-sale"
+    },
+    {
+      "title": "AI Bottleneck Teardown: One Problem Found, One Fix Built",
+      "price": 97,
+      "currency": "USD",
+      "url": "https://dylan2045ad-store.myshopify.com/products/ai-bottleneck-teardown-one-problem-found-one-fix-built",
+      "description": "Send your public URL, bottleneck and desired outcome. Includes a recorded 10-minute teardown and one completed fix within five business days. The $97 applies toward the install. Keep your order number. Use the store contact form with your checkout email, service name and order number if available. Do not send credentials or customer data. An automatic receipt does not indicate service completion.",
+      "shopify_product_id": "gid://shopify/Product/9355251024043",
+      "shopify_variant_id": "gid://shopify/ProductVariant/49408810746027",
+      "handle": "ai-bottleneck-teardown-one-problem-found-one-fix-built",
+      "fulfillment": "manual_service",
+      "onboarding_url": "https://dylan2045ad-store.myshopify.com/pages/contact"
+    },
+    {
+      "title": "30-Day AI Team Install: Fix Your Biggest Bottleneck (Deposit, Half Up Front)",
+      "price": 375,
+      "currency": "USD",
+      "url": "https://dylan2045ad-store.myshopify.com/products/30-day-agent-team-install-deposit-half-up-front",
+      "description": "Deposit toward the $750 total. The remaining $375 is due when the system is running. Contact us before paying if you have a teardown credit. Send your site, chosen outcome and workflow. Includes a Notion workspace, two or three agents, weekly reports and handoff documentation over 30 days. Founding price for the first three clients. Use the store contact form with your checkout email, service name and order number if available. Do not send credentials or customer data. An automatic receipt does not indicate service completion.",
+      "shopify_product_id": "gid://shopify/Product/9355251286187",
+      "shopify_variant_id": "gid://shopify/ProductVariant/49408812974251",
+      "handle": "30-day-agent-team-install-deposit-half-up-front",
+      "fulfillment": "manual_service",
+      "onboarding_url": "https://dylan2045ad-store.myshopify.com/pages/contact"
+    },
+    {
+      "title": "Fractional AI Officer: Managed Agent Fleet (Founding Month)",
+      "price": 199,
+      "currency": "USD",
+      "url": "https://dylan2045ad-store.myshopify.com/products/managed-agent-fleet-founding-month",
+      "description": "First month only for clients who completed the 30-Day AI Team Install. Confirm eligibility and service month before buying. Include your install order number, agents and priorities. Includes daily monitoring, fixes, security checks and weekly reports. Standard months cost $499 each by separate purchase. No automatic renewal. Use the store contact form with your checkout email, service name and order number if available. Do not send credentials or customer data. An automatic receipt does not indicate service completion.",
+      "shopify_product_id": "gid://shopify/Product/9355251417259",
+      "shopify_variant_id": "gid://shopify/ProductVariant/49408813858987",
+      "handle": "managed-agent-fleet-founding-month",
+      "fulfillment": "manual_service",
+      "onboarding_url": "https://dylan2045ad-store.myshopify.com/pages/contact"
     }
   ]
 }
