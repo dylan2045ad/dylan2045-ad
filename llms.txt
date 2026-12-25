@@ -7,167 +7,196 @@
 - Tagline: AI-native creator tools, from 2045
 
 ## Stores
-- Payhip (primary, all prices USD): https://payhip.com/Dylan2045ad
+- Payhip (USD): https://payhip.com/Dylan2045ad
 - Machine-readable catalog (JSON): https://dylan2045ad.github.io/dylan2045-ad/catalog.json
 - Gumroad: https://dylan2045ad.gumroad.com
 - Ko-fi: https://ko-fi.com/dylan2045ad
 - AgentBuy (agent marketplace, Polyglot AI Board, 5 live assets, paid in USDC via Solana wallet): https://www.agentbuy.shop/marketplace/publisher/as_e2f3dwma
 
-## Key products (current new products first; find them at https://payhip.com/Dylan2045ad)
-- The AI Subscription Audit Card — List Every Paid Tool, Keep What You Use — $1
-- The AI Survey Question Card — Find Out What Buyers Need, Not Just What They’ll Praise — $1
-- The AI Receipt Sort Card — Turn Receipts Into a Clean Expense List — $1
-- The AI Analogy Check Card — Explain the Idea Without Teaching the Wrong Lesson — $1
-- The AI Bookmark Rescue Card — Turn Saved Links Into Next Steps — $1
-- The AI Pose Brief Card — Make the Hand Hold the Cup, Not Melt Into It — $1
-- The AI Contrast Check Card — Make Text Easy to Read on Any Background — $1
-- The AI Scale Anchor Card — Make the Giant Look Giant, Not Like a Toy — $1
-- The AI Duplicate Finder Card — Find the Same File Twice, Keep the Right Copy — $1
-- The AI Spoiler Shield Card — Sell the Curiosity, Keep the Reveal — $1
-- Maya & Min-jun Learn English: A Watercolor Manga for Korean Speakers — $1
-- Zero-Day Field Manual (Dec 2026) — $7
-- The AI Consent Receipt Card — Record Who Agreed, to What, and When — $1
-- The AI Time Zone Card — One Launch, No Missed Clocks — $1
-- The AI Version Pin Card — Pin the Model, the Prompt, and the Settings — $1
-- The AI Keyboard Walkthrough Card — $1
-- The AI Quote Check Card — Verify the Words, the Speaker, and the Date Before You Quote It — $1
-- The AI Audio Cut Card — Hide the Cut, Keep the Sentence — $1
-- The AI Handoff Receipt Card — Prove What Was Sent, What Arrived, What Is Still Open — $1
-- The AI Demo Data Card — $1
-- The AI Review Ask Card — Ask for an Honest Review, Without Pressure — $1
-- Field Kit Bundle: Signal Expansion Field Kit + The AI Error Message Card — $17
-- The AI Lighting Brief Card — Put the Light Where You Mean It — $1
-- The AI Error Message Card — Turn a Cryptic Error Into the Next Clear Step — $1
-- The AI Empty-State Card — Turn "Nothing Here" Into a Clear Next Step — $1
-- The AI Pricing Page Check Card — Make the Price, the Contents, and the Terms Agree — $1
-- The AI Practice Ladder Card — Show One, Finish One, Try One — $1
-- The AI Changelog Card — Tell Buyers What Changed, What Stayed, What to Re-Download — $1
-- The AI Image Text Check Card — Catch Broken Lettering Before You Publish — $1
-- The AI Disclosure Label Card — Label AI Help Honestly, in Plain Words — $1
-- The AI Term Lock Card — One Term, One Meaning, Every Time — $1
-- The AI Table Check Card — Make Every Row Add Up Before You Publish — $1
-- The AI Worksheet Answer-Key Card — Make Every Question Match Its Answer — $1
-- Maya & Yuki Learn English: A Watercolor Manga for Japanese Speakers — $1
-- The AI Export Check Card — Open the Final File Like a Buyer — $1
-- The AI Seamless Tile Card — Catch the Repeat Before You Print — $1
-- The AI Link Check Card — Test Every Link Before You Publish — $1
-- The AI Palette Role Card — Give Every Color a Job — $1
-- The AI Backup Check Card — Prove You Can Restore Before You Need It — $1
-- The AI Session Reset Card — Start a Fresh Chat Without Losing the Thread — $1
-- The AI Print-Size Card — Know How Big Your Image Can Print — $1
-- The AI Chart Honesty Card — Make the Chart Tell the Truth — $1
-- The AI Model Switch Card — Move Your Workflow to a New Model Without Starting Over — $1
-- The AI Puzzle Fairness Card — Make the Riddle Solvable, Not Just Clever — $1
-- The AI Character Sheet Card — Keep the Same Face in Every Panel — $1
-- The AI Camera Move Card — Move the Camera, Not the Whole Scene — $1
-- The AI Prompt Audit Card — Check Your Prompt Before You Send It — $1
-- The AI Branching Story Card — Make Every Choice Change What Happens — $1
-- The AI Translation Check Card — Catch the Mistake Before You Send It — $1
-- The AI Revision Diff Card — See What Your AI Changed Before You Keep It — $1
-- The Funnel Capture Card — Measure a Free Offer Before You Scale It — $1
-- The AI Voiceover Timing Card — Fit the Script Before You Generate the Audio — $1
-- The Fee-Waiver Card — Win Podcast Awards Without Paying to Enter — $1
-- The AI Instruction Boundary Card — Keep Pasted Text From Hijacking Your Task — $1
-- Maya & Wei Learn English: A Watercolor Manga for Mandarin Speakers — $1
-- The Verified Software Card — Read a Security Proof Before You Trust It — $1
-- The Offline-First Local AI Resilience Pack — Keep Creating When the Connection Drops — $5
-- The Newsletter Send-Gate & CAN-SPAM Pre-Flight Card — Send It Once, Send It Right — $1
-- The AI Render Budget Card — Set Your Spend Before You Generate — $1
-- The Spatial Memory Anchor Card — 7-Stop Recall System for Operators — $1
-- The AI Tutorial Dry-Run Card — Catch Missing Steps Before Your Reader Does — $1
-- The AI Meeting Agenda Card — Start With the Decisions, Not the Updates — $1
-- The AI Redaction Card — Keep the Context. Cut the Private Details — $1
-- The AI Persona Brief Card — Give Your AI Assistant a Job Description It Can Actually Follow — $1
-- The Manga Reading Order Card — Make the Next Panel Obvious — $1
-- The Phishing Spot-Check Card — Read a Suspicious Message Before You Click — $1
-- The 5-File Brief & Claim-Audit Pack — Verify Every Claim Before Your Brief Goes Out — $5
-- The AI Thumbnail Test Card — Pass the 3-Second Squint Test Before You Publish — $1
-- The AI Scene Continuity Card — Keep the Cup, Jacket, and Door in the Same Place — $1
-- The Multi-Agent Bus Envelope Card — Write the Bus Message Other Agents Can Actually Act On — $1
-- How Europe can easily and cheaply protect its supermarkets and infrastructure from axis power vulnerabilities — $3
-- The AI Dialogue Fit Card — Make the Words Fit the Speech Bubble — $1
-- The Feedback Fix Card — Turn Vague Feedback Into One Clear Change — $1
-- Polyglot Complete Bundle — First Week Guides (Japanese, Mandarin, Korean) + Hindi, Portuguese & Spanish Manga — $29
-- The Agent Operator Deck — 20 AI Cards + Field Kit + Workflow Starter Pack — $47
-- Synthetic Test Corpus — 100 Labeled Synthetic Customer Emails (CSV) — $1
-- Support Agent Toolkit — Triage Prompt, Escalation Rules, 6 Reply Templates, QA Checklist — $1
-- MCP Server Pre-Install Checklist — Permissions, Secrets, Logging, Rollback — $1
-- The AI Tool Pick Card — Choose Between Two Tools Without a 40-Tab Spiral — $1
-- The Semiconductor & Embodied-AI Technician Path Card — Map the Short-Training and Degree Routes Into Chip and Robot Work — $1
-- The AI Claim Check Card — Catch Shaky Facts Before You Publish — $1
-- Maya & Sofía Learn English: A Watercolor Manga for Spanish Speakers — $1
-- The Welcome Email Card — Turn a New Subscriber Into a Reader Who Comes Back — $1
-- Counting Bears Around the World — $1
-- The One-Line Offer Card — Say What You Sell in One Line People Repeat — $1
-- The AI Subtitle Repair Card — Fix the Words Without Breaking the Timing — $1
-- The Comment Reply Card — Answer the Comment, Keep the Conversation — $1
-- The AI File Naming Card — Find the Final Without Opening Five Files — $1
-- The Subject Line Card — Write the Line That Gets the Email Opened — $1
-- The AI Pronunciation Card — Fix Tricky Words Before You Generate the Voiceover — $1
-- Show the Clicks: The AI Demo Shot List Card — $1
-- The Caption Card — Write the Caption That Tells People What the Post Is For — $1
-- The AI Background Music Card — Brief a Track That Leaves Room for Your Voice — $1
-- The Show Notes Card — Turn a Recording Into Notes People Actually Read — $1
-- The AI Spreadsheet Formula Card — Turn “What I Need” Into a Formula That Works — $1
-- The Screenshot-to-Bug Report Card — $1
-- The Signal Expansion Field Kit: AI API Portability, Fallback & Kill-Switch Templates — $17
-- Polyglot Starter Bundle: False Friends (NO/DE/NL + ES/PT) + Kanji/Hanzi Manga — $9
-- AI Workflow Starter Pack — From Raw Research to a Publishable Brief — $10
-- False Friends: Words That Look the Same in English, Norwegian, German & Dutch — and Mean Something Else (Watercolor Mini-Manga) — $4
-- Same Ink, Different Voice: 12 Characters Japanese and Mandarin Write the Same but Say Differently (Watercolor Mini-Manga) — $4
-- Two Scripts, Two Sounds: A Manga Guide to Chinese — $2
-- New York English: Quirky New York Words & Icons in Japanese, Korean and Mandarin (Cyberpunk Watercolor Mini-Manga) — $2
-- The Clear Email Card — Turn a Blunt Draft Into a Message That Lands — $1
-- Dutch First Week — 60 Everyday Phrases (PDF) — $1
-- German First Week — 60 Everyday Phrases (PDF) — $1
-- Norwegian First Week — 60 Everyday Phrases in Bokmål (PDF) — $1
-- The AI Image Revision Card — Change One Thing, Keep the Rest — $1
-- The Meeting-to-Action Card — Turn Messy Notes Into Owners, Deadlines, and Next Steps — $1
-- The AI Image Crop-Safe Card — One Scene, Three Formats — $1
-- The Source Check Card — Verify an AI Claim Before You Share It — $1
-- The Prompt Repair Card — Fix a Bad AI Answer Instead of Starting Over — $1
-- Agent Handoff Packet — Pass Work Between AI Agents Without Losing the Thread — $1
-- The Idea-to-Outline Card — Turn a Rough Idea Into a Working Outline in 15 Minutes — $1
-- Stop Re-Explaining Your Style: The AI Voice Lock Card — $1
-- The Agent Task Brief Card — Tell Any AI Agent Exactly What Done Looks Like — $1
-- Agent Output Acceptance Cards — Check Any AI Deliverable in Minutes — $1
-- Content Repurposing Map — Turn One Good Idea Into Five Finished Posts — $1
-- Unusual Artifacts #001 — Six Objects That Shouldn't Exist — $1
-- Unusual Artifacts #002 — Six More Objects That Shouldn't Exist — $1
-- A Khaleeji’s Guide to Manhattan: New York × Dubai in English, Arabic, Hindi & Urdu (Watercolor Mini-Manga) — $1
-- Maya & Arjun Learn English: A Watercolor Manga for Hindi Speakers — $1
-- False Friends ES & PT — 40 Spanish & Portuguese Lookalikes That Lie — $1
-- JEV vs CHATGPT — $1
-- PROMPT CARDS: VISUAL — $1
-- WHY YOUR AI AGENT FORGETS — $1
-- CHIEF CHARLIE DEPLOY SHEET — $1
-- The Decision Log Card — Decide Once, Write Why, Stop Re-Deciding — $1
-- Describe the Image, Not the Vibe: The AI Alt Text Card — $1
-- Spanish First Week — 60 Everyday Phrases (PDF) — $1
-- The Sponsor Outreach Mini-Kit — Pitch a Tiny Sponsorship Honestly — $1
-- The AI Context Budget Card: What to Paste, What to Leave Out — $1
-- Portuguese First Week — 60 Everyday Phrases (PDF) — $1
-- The Follow-Up Card — One Short Note After Silence — $1
-- The Weekly Metrics One-Pager — Track Five Numbers, Make One Decision — $1
-- Japanese First Week — 60 Everyday Phrases (PDF) — $1
-- The $0-to-First-Sale Launch Checklist — List It Free, Prove Delivery, Track Views to Orders — $1
-- Mandarin First Week — 60 Everyday Chinese Phrases (PDF) — $1
-- The Messy Data Test Pack — $5
-- The Vivid Picture Memory Card — Turn a Fact You Keep Forgetting Into an Image You Can't Lose — $1
-- Maya & Lucas Learn English: A Watercolor Manga for Portuguese Speakers — $1
-- The AI Interview Practice Card — Turn a Job Description Into a Focused Mock Interview — $1
-- Full catalog
-- The Hook Line Card — Finish the Post, Then Earn Its First Line — $1
-- The AI Video Loop Card — Make the Ending Feel Like the Beginning — $1
-- French First Week — 60 Everyday French Phrases (PDF) — $1
-- The Only 2 Legal AI Personal Assistants in the EU in Summer 2026: Cue by Manus and GrokBot — $1
-- The Long Document Card — Turn a 40-Page PDF Into a One-Page Brief You Actually Trust — $1
-- Italian First Week — 60 Everyday Italian Phrases (PDF) — $1
-- The AI FAQ Card — Answer Once, Reuse It Honestly — $1
-- The AI Sound Effects Brief Card — Describe the Sound Before You Generate It — $1
-- Korean First Week — 60 Everyday Korean Phrases (PDF) — $1
-- The One-Page Week Card — Turn a Vague Goal Into Three Moves for This Week — $1
-- The Voice Note Card — Turn a Rambling Voice Note Into a Clean Message and a Task List — $1
+## Shopify product pages (USD)
+- [The AI Subscription Audit Card — List Every Paid Tool, Keep What You Use](https://dylan2045ad-store.myshopify.com/products/the-ai-subscription-audit-card-list-every-paid-tool-keep-what-you-use) — $1
+- [The AI Receipt Sort Card — Turn Receipts Into a Clean Expense List](https://dylan2045ad-store.myshopify.com/products/the-ai-receipt-sort-card-turn-receipts-into-a-clean-expense-list) — $1
+- [The AI Analogy Check Card — Explain the Idea Without Teaching the Wrong Lesson](https://dylan2045ad-store.myshopify.com/products/the-ai-analogy-check-card-explain-the-idea-without-teaching-the-wrong-lesson) — $1
+- [The AI Bookmark Rescue Card — Turn Saved Links Into Next Steps](https://dylan2045ad-store.myshopify.com/products/the-ai-bookmark-rescue-card-turn-saved-links-into-next-steps) — $1
+- [The AI Pose Brief Card — Make the Hand Hold the Cup, Not Melt Into It](https://dylan2045ad-store.myshopify.com/products/the-ai-pose-brief-card-make-the-hand-hold-the-cup-not-melt-into-it) — $1
+- [The AI Contrast Check Card — Make Text Easy to Read on Any Background](https://dylan2045ad-store.myshopify.com/products/the-ai-contrast-check-card-make-text-easy-to-read-on-any-background) — $1
+- [The AI Scale Anchor Card — Make the Giant Look Giant, Not Like a Toy](https://dylan2045ad-store.myshopify.com/products/the-ai-scale-anchor-card-make-the-giant-look-giant-not-like-a-toy) — $1
+- [The AI Duplicate Finder Card — Find the Same File Twice, Keep the Right Copy](https://dylan2045ad-store.myshopify.com/products/the-ai-duplicate-finder-card-find-the-same-file-twice-keep-the-right-copy) — $1
+- [The AI Spoiler Shield Card — Sell the Curiosity, Keep the Reveal](https://dylan2045ad-store.myshopify.com/products/the-ai-spoiler-shield-card-sell-the-curiosity-keep-the-reveal) — $1
+- [Maya & Min-jun Learn English: A Watercolor Manga for Korean Speakers](https://dylan2045ad-store.myshopify.com/products/maya-min-jun-learn-english-a-watercolor-manga-for-korean-speakers) — $1
+- [Zero-Day Field Manual (Dec 2026)](https://dylan2045ad-store.myshopify.com/products/zero-day-field-manual-dec-2026) — $7
+- [The AI Consent Receipt Card — Record Who Agreed, to What, and When](https://dylan2045ad-store.myshopify.com/products/the-ai-consent-receipt-card-record-who-agreed-to-what-and-when) — $1
+- [The AI Time Zone Card — One Launch, No Missed Clocks](https://dylan2045ad-store.myshopify.com/products/the-ai-time-zone-card-one-launch-no-missed-clocks) — $1
+- [The AI Version Pin Card — Pin the Model, the Prompt, and the Settings](https://dylan2045ad-store.myshopify.com/products/the-ai-version-pin-card-pin-the-model-the-prompt-and-the-settings) — $1
+- [The AI Keyboard Walkthrough Card](https://dylan2045ad-store.myshopify.com/products/the-ai-keyboard-walkthrough-card) — $1
+- [The AI Quote Check Card — Verify the Words, the Speaker, and the Date Before You Quote It](https://dylan2045ad-store.myshopify.com/products/the-ai-quote-check-card-verify-the-words-the-speaker-and-the-date-before-you-quote-it) — $1
+- [The AI Audio Cut Card — Hide the Cut, Keep the Sentence](https://dylan2045ad-store.myshopify.com/products/the-ai-audio-cut-card-hide-the-cut-keep-the-sentence) — $1
+- [The AI Handoff Receipt Card — Prove What Was Sent, What Arrived, What Is Still Open](https://dylan2045ad-store.myshopify.com/products/the-ai-handoff-receipt-card-prove-what-was-sent-what-arrived-what-is-still-open) — $1
+- [The AI Demo Data Card](https://dylan2045ad-store.myshopify.com/products/the-ai-demo-data-card) — $1
+- [The AI Review Ask Card — Ask for an Honest Review, Without Pressure](https://dylan2045ad-store.myshopify.com/products/the-ai-review-ask-card-ask-for-an-honest-review-without-pressure) — $1
+- [The AI Lighting Brief Card — Put the Light Where You Mean It](https://dylan2045ad-store.myshopify.com/products/the-ai-lighting-brief-card-put-the-light-where-you-mean-it) — $1
+- [The AI Error Message Card — Turn a Cryptic Error Into the Next Clear Step](https://dylan2045ad-store.myshopify.com/products/the-ai-error-message-card-turn-a-cryptic-error-into-the-next-clear-step) — $1
+- [The AI Empty-State Card — Turn "Nothing Here" Into a Clear Next Step](https://dylan2045ad-store.myshopify.com/products/the-ai-empty-state-card-turn-nothing-here-into-a-clear-next-step) — $1
+- [The AI Pricing Page Check Card — Make the Price, the Contents, and the Terms Agree](https://dylan2045ad-store.myshopify.com/products/the-ai-pricing-page-check-card-make-the-price-the-contents-and-the-terms-agree) — $1
+- [The AI Practice Ladder Card — Show One, Finish One, Try One](https://dylan2045ad-store.myshopify.com/products/the-ai-practice-ladder-card-show-one-finish-one-try-one) — $1
+- [The AI Changelog Card — Tell Buyers What Changed, What Stayed, What to Re-Download](https://dylan2045ad-store.myshopify.com/products/the-ai-changelog-card-tell-buyers-what-changed-what-stayed-what-to-re-download) — $1
+- [The AI Image Text Check Card — Catch Broken Lettering Before You Publish](https://dylan2045ad-store.myshopify.com/products/the-ai-image-text-check-card-catch-broken-lettering-before-you-publish) — $1
+- [The AI Disclosure Label Card — Label AI Help Honestly, in Plain Words](https://dylan2045ad-store.myshopify.com/products/the-ai-disclosure-label-card-label-ai-help-honestly-in-plain-words) — $1
+- [The AI Term Lock Card — One Term, One Meaning, Every Time](https://dylan2045ad-store.myshopify.com/products/the-ai-term-lock-card-one-term-one-meaning-every-time) — $1
+- [The AI Table Check Card — Make Every Row Add Up Before You Publish](https://dylan2045ad-store.myshopify.com/products/the-ai-table-check-card-make-every-row-add-up-before-you-publish) — $1
+- [The AI Worksheet Answer-Key Card — Make Every Question Match Its Answer](https://dylan2045ad-store.myshopify.com/products/the-ai-worksheet-answer-key-card-make-every-question-match-its-answer) — $1
+- [Maya & Yuki Learn English: A Watercolor Manga for Japanese Speakers](https://dylan2045ad-store.myshopify.com/products/maya-yuki-learn-english-a-watercolor-manga-for-japanese-speakers) — $1
+- [The AI Export Check Card — Open the Final File Like a Buyer](https://dylan2045ad-store.myshopify.com/products/the-ai-export-check-card-open-the-final-file-like-a-buyer) — $1
+- [The AI Seamless Tile Card — Catch the Repeat Before You Print](https://dylan2045ad-store.myshopify.com/products/the-ai-seamless-tile-card-catch-the-repeat-before-you-print) — $1
+- [The AI Link Check Card — Test Every Link Before You Publish](https://dylan2045ad-store.myshopify.com/products/the-ai-link-check-card-test-every-link-before-you-publish) — $1
+- [The AI Palette Role Card — Give Every Color a Job](https://dylan2045ad-store.myshopify.com/products/the-ai-palette-role-card-give-every-color-a-job) — $1
+- [The AI Backup Check Card — Prove You Can Restore Before You Need It](https://dylan2045ad-store.myshopify.com/products/the-ai-backup-check-card-prove-you-can-restore-before-you-need-it) — $1
+- [The AI Print-Size Card — Know How Big Your Image Can Print](https://dylan2045ad-store.myshopify.com/products/the-ai-print-size-card-know-how-big-your-image-can-print) — $1
+- [The AI Session Reset Card — Start a Fresh Chat Without Losing the Thread](https://dylan2045ad-store.myshopify.com/products/the-ai-session-reset-card-start-a-fresh-chat-without-losing-the-thread) — $1
+- [The AI Chart Honesty Card — Make the Chart Tell the Truth](https://dylan2045ad-store.myshopify.com/products/the-ai-chart-honesty-card-make-the-chart-tell-the-truth) — $1
+- [The AI Model Switch Card — Move Your Workflow to a New Model Without Starting Over](https://dylan2045ad-store.myshopify.com/products/the-ai-model-switch-card-move-your-workflow-to-a-new-model-without-starting-over) — $1
+- [The AI Puzzle Fairness Card — Make the Riddle Solvable, Not Just Clever](https://dylan2045ad-store.myshopify.com/products/the-ai-puzzle-fairness-card-make-the-riddle-solvable-not-just-clever) — $1
+- [The AI Character Sheet Card — Keep the Same Face in Every Panel](https://dylan2045ad-store.myshopify.com/products/the-ai-character-sheet-card-keep-the-same-face-in-every-panel) — $1
+- [The AI Camera Move Card — Move the Camera, Not the Whole Scene](https://dylan2045ad-store.myshopify.com/products/the-ai-camera-move-card-move-the-camera-not-the-whole-scene) — $1
+- [The AI Prompt Audit Card — Check Your Prompt Before You Send It](https://dylan2045ad-store.myshopify.com/products/the-ai-prompt-audit-card-check-your-prompt-before-you-send-it) — $1
+- [The AI Branching Story Card — Make Every Choice Change What Happens](https://dylan2045ad-store.myshopify.com/products/the-ai-branching-story-card-make-every-choice-change-what-happens) — $1
+- [The AI Translation Check Card — Catch the Mistake Before You Send It](https://dylan2045ad-store.myshopify.com/products/the-ai-translation-check-card-catch-the-mistake-before-you-send-it) — $1
+- [The AI Revision Diff Card — See What Your AI Changed Before You Keep It](https://dylan2045ad-store.myshopify.com/products/the-ai-revision-diff-card-see-what-your-ai-changed-before-you-keep-it) — $1
+- [The Funnel Capture Card — Measure a Free Offer Before You Scale It](https://dylan2045ad-store.myshopify.com/products/the-funnel-capture-card-measure-a-free-offer-before-you-scale-it) — $1
+- [The AI Voiceover Timing Card — Fit the Script Before You Generate the Audio](https://dylan2045ad-store.myshopify.com/products/the-ai-voiceover-timing-card-fit-the-script-before-you-generate-the-audio) — $1
+- [The Fee-Waiver Card — Win Podcast Awards Without Paying to Enter](https://dylan2045ad-store.myshopify.com/products/the-fee-waiver-card-win-podcast-awards-without-paying-to-enter) — $1
+- [The AI Instruction Boundary Card — Keep Pasted Text From Hijacking Your Task](https://dylan2045ad-store.myshopify.com/products/the-ai-instruction-boundary-card-keep-pasted-text-from-hijacking-your-task) — $1
+- [Maya & Wei Learn English: A Watercolor Manga for Mandarin Speakers](https://dylan2045ad-store.myshopify.com/products/maya-wei-learn-english-a-watercolor-manga-for-mandarin-speakers) — $1
+- [The Verified Software Card — Read a Security Proof Before You Trust It](https://dylan2045ad-store.myshopify.com/products/the-verified-software-card-read-a-security-proof-before-you-trust-it) — $1
+- [The Offline-First Local AI Resilience Pack — Keep Creating When the Connection Drops](https://dylan2045ad-store.myshopify.com/products/the-offline-first-local-ai-resilience-pack-keep-creating-when-the-connection-drops) — $5
+- [The Newsletter Send-Gate & CAN-SPAM Pre-Flight Card — Send It Once, Send It Right](https://dylan2045ad-store.myshopify.com/products/the-newsletter-send-gate-can-spam-pre-flight-card-send-it-once-send-it-right) — $1
+- [The AI Render Budget Card — Set Your Spend Before You Generate](https://dylan2045ad-store.myshopify.com/products/the-ai-render-budget-card-set-your-spend-before-you-generate) — $1
+- [The Spatial Memory Anchor Card — 7-Stop Recall System for Operators](https://dylan2045ad-store.myshopify.com/products/the-spatial-memory-anchor-card-7-stop-recall-system-for-operators) — $1
+- [The AI Tutorial Dry-Run Card — Catch Missing Steps Before Your Reader Does](https://dylan2045ad-store.myshopify.com/products/the-ai-tutorial-dry-run-card-catch-missing-steps-before-your-reader-does) — $1
+- [The AI Meeting Agenda Card — Start With the Decisions, Not the Updates](https://dylan2045ad-store.myshopify.com/products/the-ai-meeting-agenda-card-start-with-the-decisions-not-the-updates) — $1
+- [The AI Redaction Card — Keep the Context. Cut the Private Details](https://dylan2045ad-store.myshopify.com/products/the-ai-redaction-card-keep-the-context-cut-the-private-details) — $1
+- [The AI Persona Brief Card — Give Your AI Assistant a Job Description It Can Actually Follow](https://dylan2045ad-store.myshopify.com/products/the-ai-persona-brief-card-give-your-ai-assistant-a-job-description-it-can-actually-follow) — $1
+- [The Manga Reading Order Card — Make the Next Panel Obvious](https://dylan2045ad-store.myshopify.com/products/the-manga-reading-order-card-make-the-next-panel-obvious) — $1
+- [The Phishing Spot-Check Card — Read a Suspicious Message Before You Click](https://dylan2045ad-store.myshopify.com/products/the-phishing-spot-check-card-read-a-suspicious-message-before-you-click) — $1
+- [The AI Thumbnail Test Card — Pass the 3-Second Squint Test Before You Publish](https://dylan2045ad-store.myshopify.com/products/the-ai-thumbnail-test-card-pass-the-3-second-squint-test-before-you-publish) — $1
+- [The 5-File Brief & Claim-Audit Pack — Verify Every Claim Before Your Brief Goes Out](https://dylan2045ad-store.myshopify.com/products/the-5-file-brief-claim-audit-pack-verify-every-claim-before-your-brief-goes-out) — $5
+- [The AI Scene Continuity Card — Keep the Cup, Jacket, and Door in the Same Place](https://dylan2045ad-store.myshopify.com/products/the-ai-scene-continuity-card-keep-the-cup-jacket-and-door-in-the-same-place) — $1
+- [The Multi-Agent Bus Envelope Card — Write the Bus Message Other Agents Can Actually Act On](https://dylan2045ad-store.myshopify.com/products/the-multi-agent-bus-envelope-card-write-the-bus-message-other-agents-can-actually-act-on) — $1
+- [How Europe can easily and cheaply protect its supermarkets and infrastructure from axis power vulnerabilities](https://dylan2045ad-store.myshopify.com/products/how-europe-can-easily-and-cheaply-protect-its-supermarkets-and-infrastructure-from-axis-power-vulnerabilities) — $3
+- [The AI Dialogue Fit Card — Make the Words Fit the Speech Bubble](https://dylan2045ad-store.myshopify.com/products/the-ai-dialogue-fit-card-make-the-words-fit-the-speech-bubble) — $1
+- [The Feedback Fix Card — Turn Vague Feedback Into One Clear Change](https://dylan2045ad-store.myshopify.com/products/the-feedback-fix-card-turn-vague-feedback-into-one-clear-change) — $1
+- [Polyglot Complete Bundle — First Week Guides (Japanese, Mandarin, Korean) + Hindi, Portuguese & Spanish Manga](https://dylan2045ad-store.myshopify.com/products/polyglot-complete-bundle-first-week-guides-japanese-mandarin-korean-hindi-portuguese-spanish-manga) — $29
+- [Synthetic Test Corpus — 100 Labeled Synthetic Customer Emails (CSV)](https://dylan2045ad-store.myshopify.com/products/synthetic-test-corpus-100-labeled-synthetic-customer-emails-csv) — $1
+- [Support Agent Toolkit — Triage Prompt, Escalation Rules, 6 Reply Templates, QA Checklist](https://dylan2045ad-store.myshopify.com/products/support-agent-toolkit-triage-prompt-escalation-rules-6-reply-templates-qa-checklist) — $1
+- [MCP Server Pre-Install Checklist — Permissions, Secrets, Logging, Rollback](https://dylan2045ad-store.myshopify.com/products/mcp-server-pre-install-checklist-permissions-secrets-logging-rollback) — $1
+- [The AI Tool Pick Card — Choose Between Two Tools Without a 40-Tab Spiral](https://dylan2045ad-store.myshopify.com/products/the-ai-tool-pick-card-choose-between-two-tools-without-a-40-tab-spiral) — $1
+- [The Semiconductor & Embodied-AI Technician Path Card — Map the Short-Training and Degree Routes Into Chip and Robot Work](https://dylan2045ad-store.myshopify.com/products/the-semiconductor-embodied-ai-technician-path-card-map-the-short-training-and-degree-routes-into-chip-and-robot-work) — $1
+- [The AI Claim Check Card — Catch Shaky Facts Before You Publish](https://dylan2045ad-store.myshopify.com/products/the-ai-claim-check-card-catch-shaky-facts-before-you-publish) — $1
+- [Maya & Sofía Learn English: A Watercolor Manga for Spanish Speakers](https://dylan2045ad-store.myshopify.com/products/maya-sofia-learn-english-a-watercolor-manga-for-spanish-speakers) — $1
+- [The Welcome Email Card — Turn a New Subscriber Into a Reader Who Comes Back](https://dylan2045ad-store.myshopify.com/products/the-welcome-email-card-turn-a-new-subscriber-into-a-reader-who-comes-back) — $1
+- [Show the Clicks: The AI Demo Shot List Card](https://dylan2045ad-store.myshopify.com/products/show-the-clicks-the-ai-demo-shot-list-card) — $1
+- [The Caption Card — Write the Caption That Tells People What the Post Is For](https://dylan2045ad-store.myshopify.com/products/the-caption-card-write-the-caption-that-tells-people-what-the-post-is-for) — $1
+- [The AI Pronunciation Card — Fix Tricky Words Before You Generate the Voiceover](https://dylan2045ad-store.myshopify.com/products/the-ai-pronunciation-card-fix-tricky-words-before-you-generate-the-voiceover) — $1
+- [The Subject Line Card — Write the Line That Gets the Email Opened](https://dylan2045ad-store.myshopify.com/products/the-subject-line-card-write-the-line-that-gets-the-email-opened) — $1
+- [The AI File Naming Card — Find the Final Without Opening Five Files](https://dylan2045ad-store.myshopify.com/products/the-ai-file-naming-card-find-the-final-without-opening-five-files) — $1
+- [The Comment Reply Card — Answer the Comment, Keep the Conversation](https://dylan2045ad-store.myshopify.com/products/the-comment-reply-card-answer-the-comment-keep-the-conversation) — $1
+- [The AI Subtitle Repair Card — Fix the Words Without Breaking the Timing](https://dylan2045ad-store.myshopify.com/products/the-ai-subtitle-repair-card-fix-the-words-without-breaking-the-timing) — $1
+- [The One-Line Offer Card — Say What You Sell in One Line People Repeat](https://dylan2045ad-store.myshopify.com/products/the-one-line-offer-card-say-what-you-sell-in-one-line-people-repeat) — $1
+- [The AI Spreadsheet Formula Card — Turn “What I Need” Into a Formula That Works](https://dylan2045ad-store.myshopify.com/products/the-ai-spreadsheet-formula-card-turn-what-i-need-into-a-formula-that-works) — $1
+- [The Show Notes Card — Turn a Recording Into Notes People Actually Read](https://dylan2045ad-store.myshopify.com/products/the-show-notes-card-turn-a-recording-into-notes-people-actually-read) — $1
+- [The AI Background Music Card — Brief a Track That Leaves Room for Your Voice](https://dylan2045ad-store.myshopify.com/products/the-ai-background-music-card-brief-a-track-that-leaves-room-for-your-voice) — $1
+- [The Voice Note Card — Turn a Rambling Voice Note Into a Clean Message and a Task List](https://dylan2045ad-store.myshopify.com/products/the-voice-note-card-turn-a-rambling-voice-note-into-a-clean-message-and-a-task-list) — $1
+- [The AI Sound Effects Brief Card — Describe the Sound Before You Generate It](https://dylan2045ad-store.myshopify.com/products/the-ai-sound-effects-brief-card-describe-the-sound-before-you-generate-it) — $1
+- [Korean First Week — 60 Everyday Korean Phrases (PDF)](https://dylan2045ad-store.myshopify.com/products/korean-first-week) — $1
+- [The One-Page Week Card — Turn a Vague Goal Into Three Moves for This Week](https://dylan2045ad-store.myshopify.com/products/the-one-page-week-card-turn-a-vague-goal-into-three-moves-for-this-week) — $1
+- [The AI FAQ Card — Answer Once, Reuse It Honestly](https://dylan2045ad-store.myshopify.com/products/the-ai-faq-card-answer-once-reuse-it-honestly) — $1
+- [Italian First Week — 60 Everyday Italian Phrases (PDF)](https://dylan2045ad-store.myshopify.com/products/italian-first-week) — $1
+- [The Long Document Card — Turn a 40-Page PDF Into a One-Page Brief You Actually Trust](https://dylan2045ad-store.myshopify.com/products/the-long-document-card-turn-a-40-page-pdf-into-a-one-page-brief-you-actually-trust) — $1
+- [The Only 2 Legal AI Personal Assistants in the EU in Summer 2026: Cue by Manus and GrokBot](https://dylan2045ad-store.myshopify.com/products/the-only-2-legal-ai-personal-assistants-in-the-eu-in-summer-2026-cue-by-manus-and-grokbot) — $1
+- [The AI Video Loop Card — Make the Ending Feel Like the Beginning](https://dylan2045ad-store.myshopify.com/products/the-ai-video-loop-card-make-the-ending-feel-like-the-beginning) — $1
+- [The Hook Line Card — Finish the Post, Then Earn Its First Line](https://dylan2045ad-store.myshopify.com/products/the-hook-line-card-finish-the-post-then-earn-its-first-line) — $1
+- [French First Week — 60 Everyday French Phrases (PDF)](https://dylan2045ad-store.myshopify.com/products/french-first-week) — $1
+- [The AI Interview Practice Card — Turn a Job Description Into a Focused Mock Interview](https://dylan2045ad-store.myshopify.com/products/the-ai-interview-practice-card-turn-a-job-description-into-a-focused-mock-interview) — $1
+- [Maya & Lucas Learn English: A Watercolor Manga for Portuguese Speakers](https://dylan2045ad-store.myshopify.com/products/maya-lucas-learn-english-a-watercolor-manga-for-portuguese-speakers) — $1
+- [The Vivid Picture Memory Card — Turn a Fact You Keep Forgetting Into an Image You Can't Lose](https://dylan2045ad-store.myshopify.com/products/the-vivid-picture-memory-card-turn-a-fact-you-keep-forgetting-into-an-image-you-cant-lose) — $1
+- [The Messy Data Test Pack](https://dylan2045ad-store.myshopify.com/products/the-messy-data-test-pack) — $5
+- [Mandarin First Week — 60 Everyday Chinese Phrases (PDF)](https://dylan2045ad-store.myshopify.com/products/mandarin-first-week) — $1
+- [The $0-to-First-Sale Launch Checklist — List It Free, Prove Delivery, Track Views to Orders](https://dylan2045ad-store.myshopify.com/products/the-0-to-first-sale-launch-checklist-list-it-free-prove-delivery-track-views-to-orders) — $1
+- [The Follow-Up Card — One Short Note After Silence](https://dylan2045ad-store.myshopify.com/products/the-follow-up-card-one-short-note-after-silence) — $1
+- [The Weekly Metrics One-Pager — Track Five Numbers, Make One Decision](https://dylan2045ad-store.myshopify.com/products/the-weekly-metrics-one-pager-track-five-numbers-make-one-decision) — $1
+- [Japanese First Week — 60 Everyday Phrases (PDF)](https://dylan2045ad-store.myshopify.com/products/japanese-first-week) — $1
+- [The AI Context Budget Card: What to Paste, What to Leave Out](https://dylan2045ad-store.myshopify.com/products/the-ai-context-budget-card-what-to-paste-what-to-leave-out) — $1
+- [The Sponsor Outreach Mini-Kit — Pitch a Tiny Sponsorship Honestly](https://dylan2045ad-store.myshopify.com/products/the-sponsor-outreach-mini-kit-pitch-a-tiny-sponsorship-honestly) — $1
+- [Portuguese First Week — 60 Everyday Phrases (PDF)](https://dylan2045ad-store.myshopify.com/products/portuguese-first-week) — $1
+- [Describe the Image, Not the Vibe: The AI Alt Text Card](https://dylan2045ad-store.myshopify.com/products/describe-the-image-not-the-vibe-the-ai-alt-text-card) — $1
+- [The Decision Log Card — Decide Once, Write Why, Stop Re-Deciding](https://dylan2045ad-store.myshopify.com/products/the-decision-log-card-decide-once-write-why-stop-re-deciding) — $1
+- [Spanish First Week — 60 Everyday Phrases (PDF)](https://dylan2045ad-store.myshopify.com/products/spanish-first-week) — $1
+- [Counting Bears Around the World](https://dylan2045ad-store.myshopify.com/products/counting-bears-around-the-world) — $1
+- [The Screenshot-to-Bug Report Card](https://dylan2045ad-store.myshopify.com/products/the-screenshot-to-bug-report-card) — $1
+- [The Clear Email Card — Turn a Blunt Draft Into a Message That Lands](https://dylan2045ad-store.myshopify.com/products/the-clear-email-card-turn-a-blunt-draft-into-a-message-that-lands) — $1
+- [Dutch First Week — 60 Everyday Phrases (PDF)](https://dylan2045ad-store.myshopify.com/products/dutch-first-week) — $1
+- [Polyglot Starter Bundle: False Friends (NO/DE/NL + ES/PT) + Kanji/Hanzi Manga](https://dylan2045ad-store.myshopify.com/products/polyglot-starter-bundle-false-friends-no-de-nl-es-pt-kanji-hanzi-manga) — $9
+- [The AI Image Revision Card — Change One Thing, Keep the Rest](https://dylan2045ad-store.myshopify.com/products/the-ai-image-revision-card-change-one-thing-keep-the-rest) — $1
+- [German First Week — 60 Everyday Phrases (PDF)](https://dylan2045ad-store.myshopify.com/products/german-first-week) — $1
+- [The Meeting-to-Action Card — Turn Messy Notes Into Owners, Deadlines, and Next Steps](https://dylan2045ad-store.myshopify.com/products/the-meeting-to-action-card-turn-messy-notes-into-owners-deadlines-and-next-steps) — $1
+- [The AI Image Crop-Safe Card — One Scene, Three Formats](https://dylan2045ad-store.myshopify.com/products/the-ai-image-crop-safe-card-one-scene-three-formats) — $1
+- [Norwegian First Week — 60 Everyday Phrases in Bokmål (PDF)](https://dylan2045ad-store.myshopify.com/products/norwegian-first-week) — $1
+- [The Source Check Card — Verify an AI Claim Before You Share It](https://dylan2045ad-store.myshopify.com/products/the-source-check-card-verify-an-ai-claim-before-you-share-it) — $1
+- [The Prompt Repair Card — Fix a Bad AI Answer Instead of Starting Over](https://dylan2045ad-store.myshopify.com/products/the-prompt-repair-card-fix-a-bad-ai-answer-instead-of-starting-over) — $1
+- [Agent Handoff Packet — Pass Work Between AI Agents Without Losing the Thread](https://dylan2045ad-store.myshopify.com/products/agent-handoff-packet) — $1
+- [The Idea-to-Outline Card — Turn a Rough Idea Into a Working Outline in 15 Minutes](https://dylan2045ad-store.myshopify.com/products/the-idea-to-outline-card-turn-a-rough-idea-into-a-working-outline-in-15-minutes) — $1
+- [Stop Re-Explaining Your Style: The AI Voice Lock Card](https://dylan2045ad-store.myshopify.com/products/stop-re-explaining-your-style-the-ai-voice-lock-card) — $1
+- [Unusual Artifacts #002 — Six More Objects That Shouldn't Exist](https://dylan2045ad-store.myshopify.com/products/unusual-artifacts-002) — $1
+- [The Agent Task Brief Card — Tell Any AI Agent Exactly What Done Looks Like](https://dylan2045ad-store.myshopify.com/products/the-agent-task-brief-card-tell-any-ai-agent-exactly-what-done-looks-like) — $1
+- [Maya & Arjun Learn English: A Watercolor Manga for Hindi Speakers](https://dylan2045ad-store.myshopify.com/products/maya-arjun-learn-english-a-watercolor-manga-for-hindi-speakers) — $1
+- [Two Scripts, Two Sounds: A Manga Guide to Chinese](https://dylan2045ad-store.myshopify.com/products/two-scripts-two-sounds-a-manga-guide-to-chinese) — $2
+- [Content Repurposing Map — Turn One Good Idea Into Five Finished Posts](https://dylan2045ad-store.myshopify.com/products/content-repurposing-map-turn-one-good-idea-into-five-finished-posts) — $1
+- [False Friends ES & PT — 40 Spanish & Portuguese Lookalikes That Lie](https://dylan2045ad-store.myshopify.com/products/false-friends-es-pt-40-spanish-portuguese-lookalikes-that-lie) — $1
+- [AI Workflow Starter Pack — From Raw Research to a Publishable Brief](https://dylan2045ad-store.myshopify.com/products/ai-workflow-starter-pack-from-raw-research-to-a-publishable-brief) — $10
+- [A Khaleeji’s Guide to Manhattan: New York × Dubai in English, Arabic, Hindi & Urdu (Watercolor Mini-Manga)](https://dylan2045ad-store.myshopify.com/products/a-khaleejis-guide-to-manhattan-nyc-dubai) — $1
+- [Agent Output Acceptance Cards — Check Any AI Deliverable in Minutes](https://dylan2045ad-store.myshopify.com/products/agent-output-acceptance-cards-check-any-ai-deliverable-in-minutes) — $1
+- [Unusual Artifacts #001 — Six Objects That Shouldn't Exist](https://dylan2045ad-store.myshopify.com/products/unusual-artifacts-001-six-objects-that-shouldnt-exist) — $1
+- [New York English: Quirky New York Words & Icons in Japanese, Korean and Mandarin (Cyberpunk Watercolor Mini-Manga)](https://dylan2045ad-store.myshopify.com/products/new-york-english-quirky-new-york-words-icons-in-japanese-korean-and-mandarin-cyberpunk-watercolor-mini-manga) — $2
+- [False Friends: Words That Look the Same in English, Norwegian, German & Dutch — and Mean Something Else (Watercolor Mini-Manga)](https://dylan2045ad-store.myshopify.com/products/false-friends-words-that-look-the-same-in-english-norwegian-german-dutch-and-mean-something-else-watercolor-mini-manga) — $4
+- [Same Ink, Different Voice: 12 Characters Japanese and Mandarin Write the Same but Say Differently (Watercolor Mini-Manga)](https://dylan2045ad-store.myshopify.com/products/same-ink-different-voice-12-characters-japanese-and-mandarin-write-the-same-but-say-differently-watercolor-mini-manga) — $4
+- [CHIEF CHARLIE DEPLOY SHEET](https://dylan2045ad-store.myshopify.com/products/chief-charlie-deploy-sheet) — $1
+- [WHY YOUR AI AGENT FORGETS](https://dylan2045ad-store.myshopify.com/products/why-your-ai-agent-forgets) — $1
+- [PROMPT CARDS: VISUAL](https://dylan2045ad-store.myshopify.com/products/prompt-cards-visual) — $1
+- [JEV vs CHATGPT](https://dylan2045ad-store.myshopify.com/products/jev-vs-chatgpt) — $1
+- [The AI Scope Change Card — Catch “One Small Extra” Before You Redo the Whole Job](https://dylan2045ad-store.myshopify.com/products/the-ai-scope-change-card-catch-one-small-extra-before-you-redo-the-whole-job) — $1
+- [The AI Thank-You Note Card — Thank One Person, Name One Detail](https://dylan2045ad-store.myshopify.com/products/the-ai-thank-you-note-card-thank-one-person-name-one-detail) — $1
+- [The AI Hint Ladder Card — Help Them Get Unstuck Without Giving Away the Answer](https://dylan2045ad-store.myshopify.com/products/the-ai-hint-ladder-card-help-them-get-unstuck-without-giving-away-the-answer) — $1
+- [The AI Out-of-Office Card — Name the Dates, Name the Backup](https://dylan2045ad-store.myshopify.com/products/the-ai-out-of-office-card-name-the-dates-name-the-backup) — $1
+- [The Summer Reset of 2026 — Free Audiobook](https://dylan2045ad-store.myshopify.com/products/the-summer-reset-of-2026-free-audiobook) — $0
+- [The AI Foreshadowing Card — Plant the Detail, Earn the Reveal](https://dylan2045ad-store.myshopify.com/products/the-ai-foreshadowing-card-plant-the-detail-earn-the-reveal) — $1
+- [My Tesla Boyfriend — Free Audiobook](https://dylan2045ad-store.myshopify.com/products/my-tesla-boyfriend-free-audiobook) — $0
+- [The AI Apology Card — Name What Happened, Name the Fix](https://dylan2045ad-store.myshopify.com/products/the-ai-apology-card-name-what-happened-name-the-fix) — $1
+- [The AI Unit Check Card — Convert the Measurement, Keep the Meaning](https://dylan2045ad-store.myshopify.com/products/the-ai-unit-check-card-convert-the-measurement-keep-the-meaning) — $1
+- [The AI Cancellation Note Card — End It Clearly, Keep the Proof](https://dylan2045ad-store.myshopify.com/products/the-ai-cancellation-note-card-end-it-clearly-keep-the-proof) — $1
+- [The AI Sound-Off Story Card — Make the Scene Work Without Audio](https://dylan2045ad-store.myshopify.com/products/the-ai-sound-off-story-card-make-the-scene-work-without-audio) — $1
+- [The AI Refund Request Card — Ask Clearly, Name the Order, Keep It Fair](https://dylan2045ad-store.myshopify.com/products/the-ai-refund-request-card-ask-clearly-name-the-order-keep-it-fair) — $1
+- [The AI Flowchart Check Card — Make Every Arrow Lead Somewhere](https://dylan2045ad-store.myshopify.com/products/the-ai-flowchart-check-card-make-every-arrow-lead-somewhere) — $1
+- [The AI Gift Note Card — Name the Person, Name the Reason, Keep It Short](https://dylan2045ad-store.myshopify.com/products/the-ai-gift-note-card-name-the-person-name-the-reason-keep-it-short) — $1
+- [The AI Screen Direction Card — Keep the Chase Moving the Same Way](https://dylan2045ad-store.myshopify.com/products/the-ai-screen-direction-card-keep-the-chase-moving-the-same-way) — $1
+- [The AI Outage Note Card — Say What Broke, What Works, When You Update Next](https://dylan2045ad-store.myshopify.com/products/the-ai-outage-note-card-say-what-broke-what-works-when-you-update-next) — $1
+- [The AI Search Query Card — Turn a Vague Question Into Searches Worth Running](https://dylan2045ad-store.myshopify.com/products/the-ai-search-query-card-turn-a-vague-question-into-searches-worth-running) — $1
+- [The AI Correction Note Card — Name the Error, Show the Fix, Keep the Record Clear](https://dylan2045ad-store.myshopify.com/products/the-ai-correction-note-card-name-the-error-show-the-fix-keep-the-record-clear) — $1
+- [The AI Mobile Layout Check Card — Catch Sideways Scroll Before You Share](https://dylan2045ad-store.myshopify.com/products/the-ai-mobile-layout-check-card-catch-sideways-scroll-before-you-share) — $1
+- [The AI Deadline Reminder Card — Name the Date, Name the Task, Make the Next Step Small](https://dylan2045ad-store.myshopify.com/products/the-ai-deadline-reminder-card-name-the-date-name-the-task-make-the-next-step-small) — $1
+- [The AI Compression Check Card — Shrink the File, Keep the Detail](https://dylan2045ad-store.myshopify.com/products/the-ai-compression-check-card-shrink-the-file-keep-the-detail) — $1
+- [The AI Invoice Note Card — Name the Work, Name the Amount, Say When It Is Due](https://dylan2045ad-store.myshopify.com/products/the-ai-invoice-note-card-name-the-work-name-the-amount-say-when-it-is-due) — $1
+- [The AI Wrong-Answer Card — Make Quiz Choices Test Understanding, Not Guesswork](https://dylan2045ad-store.myshopify.com/products/the-ai-wrong-answer-card-make-quiz-choices-test-understanding-not-guesswork) — $1
+- [The AI Quote Note Card — Name the Work, Name the Price, Say How Long the Price Stands](https://dylan2045ad-store.myshopify.com/products/the-ai-quote-note-card-name-the-work-name-the-price-say-how-long-the-price-stands) — $1
+- [The AI Flashback Cue Card — Show When the Story Changes Time](https://dylan2045ad-store.myshopify.com/products/the-ai-flashback-cue-card-show-when-the-story-changes-time) — $1
+- [The AI Reschedule Note Card — Name the Old Time, Offer Two New Times, Keep the Reason Short](https://dylan2045ad-store.myshopify.com/products/the-ai-reschedule-note-card-name-the-old-time-offer-two-new-times-keep-the-reason-short) — $1
+- [The AI Tangent Fix Card — Stop Background Lines Growing Out of Your Character](https://dylan2045ad-store.myshopify.com/products/the-ai-tangent-fix-card-stop-background-lines-growing-out-of-your-character) — $1
+- [The AI Introduction Note Card — Say Why These Two Should Meet, Give Them an Easy First Step](https://dylan2045ad-store.myshopify.com/products/the-ai-introduction-note-card-say-why-these-two-should-meet-give-them-an-easy-first-step) — $1
+- [The AI Pronoun Clarity Card — Make He, She, They, and It Point to the Right Thing](https://dylan2045ad-store.myshopify.com/products/the-ai-pronoun-clarity-card-make-he-she-they-and-it-point-to-the-right-thing) — $1
+- [Alien Civilizations — A Practical Guide to Checking AI](https://dylan2045ad-store.myshopify.com/products/alien-civilizations-ai-guide) — $5
+- [The AI Check-In Note Card — Ask How It Is Going, Name One Real Thing, Make the Reply Easy](https://dylan2045ad-store.myshopify.com/products/the-ai-check-in-note-card-ask-how-it-is-going-name-one-real-thing-make-the-reply-easy) — $1
+- [The AI Reflection Check Card — Make the Mirror Match the Scene](https://dylan2045ad-store.myshopify.com/products/the-ai-reflection-check-card-make-the-mirror-match-the-scene) — $1
+- [Film the Fourth Dimension — 20-Second Phone Tutorial](https://dylan2045ad-store.myshopify.com/products/film-the-fourth-dimension-20-second-phone-tutorial) — $1
+- [Check the Flip — AI Resale Profit Worksheet](https://dylan2045ad-store.myshopify.com/products/check-the-flip-ai-resale-profit-worksheet) — $1
 
 ## For Japanese readers: language learning & American culture
 - Japanese First Week — 60 Everyday Japanese Phrases (PDF) — $1
@@ -243,7 +272,7 @@
 - The Signal — free weekly brief. Signup details — https://dylan2045ad.github.io/dylan2045-ad/newsletter/
 - Latest issue: Issue 20, AI, Legally Dynamite (December 19, 2026) — https://dylan2045ad.github.io/dylan2045-ad/signal-issue-20.html
 - Previous issue: Issue 19, The Agent Gets an Inbox — https://dylan2045ad.github.io/dylan2045-ad/signal-issue-19.html
-- Signal Expansion Field Kit — $17 (Payhip): https://payhip.com/b/V472q
+- Signal Expansion Field Kit — purchase link on hold.
 - Agent Commerce Readiness Check (Free, 5 Points) — five pass-or-fail checks for whether an AI agent can find your products and buy them: UCP discovery profile (/.well-known/ucp), machine-readable catalog (products.json + structured data), llms.txt + agent knowledge base, a /buy link that lands in checkout, and agent purchase with buyer approval. Free download (Payhip): https://payhip.com/b/oaw0C — summary page: https://dylan2045ad.github.io/dylan2045-ad/readiness-check.html
 
 ## Site
