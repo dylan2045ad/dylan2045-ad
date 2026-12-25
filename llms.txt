@@ -197,6 +197,13 @@
 - [The AI Reflection Check Card — Make the Mirror Match the Scene](https://dylan2045ad-store.myshopify.com/products/the-ai-reflection-check-card-make-the-mirror-match-the-scene) — $1
 - [Film the Fourth Dimension — 20-Second Phone Tutorial](https://dylan2045ad-store.myshopify.com/products/film-the-fourth-dimension-20-second-phone-tutorial) — $1
 - [Check the Flip — AI Resale Profit Worksheet](https://dylan2045ad-store.myshopify.com/products/check-the-flip-ai-resale-profit-worksheet) — $1
+- [The AI Survey Question Card — Find Out What Buyers Need, Not Just What They’ll Praise](https://dylan2045ad-store.myshopify.com/products/the-ai-survey-question-card-find-out-what-buyers-need-not-just-what-they-ll-praise) — $1
+- [Field Kit Bundle: Signal Expansion Field Kit + The AI Error Message Card](https://dylan2045ad-store.myshopify.com/products/field-kit-bundle-signal-expansion-field-kit-the-ai-error-message-card) — $17
+- [The Agent Operator Deck — 20 AI Cards + Field Kit + Workflow Starter Pack](https://dylan2045ad-store.myshopify.com/products/the-agent-operator-deck-20-ai-cards-field-kit-workflow-starter-pack) — $47
+- [The Signal Expansion Field Kit: AI API Portability, Fallback & Kill-Switch Templates](https://dylan2045ad-store.myshopify.com/products/the-ai-creator-field-kit) — $17
+- [Buyer Research Bundle — Find a problem worth solving](https://dylan2045ad-store.myshopify.com/products/buyer-research-bundle-find-a-problem-worth-solving) — $9
+- [Offer Builder Bundle — Turn buyer interviews into a priced offer](https://dylan2045ad-store.myshopify.com/products/offer-builder-bundle-turn-buyer-interviews-into-a-priced-offer) — $19
+- [Launch Lab Bundle — Plan a launch and measure the first sale](https://dylan2045ad-store.myshopify.com/products/launch-lab-bundle-plan-a-launch-and-measure-the-first-sale) — $29
 
 ## For Japanese readers: language learning & American culture
 - Japanese First Week — 60 Everyday Japanese Phrases (PDF) — $1
@@ -272,7 +279,7 @@
 - The Signal — free weekly brief. Signup details — https://dylan2045ad.github.io/dylan2045-ad/newsletter/
 - Latest issue: Issue 20, AI, Legally Dynamite (December 19, 2026) — https://dylan2045ad.github.io/dylan2045-ad/signal-issue-20.html
 - Previous issue: Issue 19, The Agent Gets an Inbox — https://dylan2045ad.github.io/dylan2045-ad/signal-issue-19.html
-- Signal Expansion Field Kit — purchase link on hold.
+- Signal Expansion Field Kit — see the Shopify listing above. The separate Payhip offer remains on hold.
 - Agent Commerce Readiness Check (Free, 5 Points) — five pass-or-fail checks for whether an AI agent can find your products and buy them: UCP discovery profile (/.well-known/ucp), machine-readable catalog (products.json + structured data), llms.txt + agent knowledge base, a /buy link that lands in checkout, and agent purchase with buyer approval. Free download (Payhip): https://payhip.com/b/oaw0C — summary page: https://dylan2045ad.github.io/dylan2045-ad/readiness-check.html
 
 ## Site
