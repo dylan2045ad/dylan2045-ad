@@ -284,14 +284,19 @@ Use the [store contact form](https://dylan2045ad-store.myshopify.com/pages/conta
 
 ## Newsletter
 - The Signal — free weekly brief. Signup details — https://dylan2045ad.github.io/dylan2045-ad/newsletter/
-- Latest issue: Issue 20, AI, Legally Dynamite (December 19, 2026) — https://dylan2045ad.github.io/dylan2045-ad/signal-issue-20.html
-- Previous issue: Issue 19, The Agent Gets an Inbox — https://dylan2045ad.github.io/dylan2045-ad/signal-issue-19.html
+- Latest issue: Issue 21, The 3D Blind Spot (December 23, 2026) — https://dylan2045ad.github.io/dylan2045-ad/signal-issue-21.html
+- Previous issue: Issue 20, AI, Legally Dynamite — https://dylan2045ad.github.io/dylan2045-ad/signal-issue-20.html
 - Signal Expansion Field Kit — see the Shopify listing above. The separate Payhip offer remains on hold.
 - Agent Commerce Readiness Check (Free, 5 Points) — five pass-or-fail checks for whether an AI agent can find your products and buy them: UCP discovery profile (/.well-known/ucp), machine-readable catalog (products.json + structured data), llms.txt + agent knowledge base, a /buy link that lands in checkout, and agent purchase with buyer approval. Free download (Payhip): https://payhip.com/b/oaw0C — summary page: https://dylan2045ad.github.io/dylan2045-ad/readiness-check.html
+
+## Audiobooks
+- Abundance by 2045 — free audiobook: https://payhip.com/b/NrLQ4
+- Summer Reset 2026 — free audiobook: https://dylan2045ad.gumroad.com/l/SummerReset2026
 
 ## Site
 - Quick links — https://dylan2045ad.github.io/dylan2045-ad/go/
 - Homepage: https://dylan2045ad.github.io/dylan2045-ad/
+- Alternate homepage: https://dylan2045-ad.netlify.app/
 - Sponsor page: https://dylan2045ad.github.io/dylan2045-ad/sponsor.html
 - AI Tools Directory (by use case): https://dylan2045ad.github.io/dylan2045-ad/tools
 
