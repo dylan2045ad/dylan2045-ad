@@ -67,7 +67,15 @@ for (const page of pages) {
 }
 if (latest) {
   const {number,title,date,teaser,cover,page} = latest;
-  const prev = data.issues.filter(i=>i.number<number).sort((a,b)=>b.number-a.number)[0];
+  let prev = data.issues.filter(i=>i.number<number).sort((a,b)=>b.number-a.number)[0];
+  // A published issue without cover art can still be the previous issue.
+  const prior = pages.find(f => Number(f.split('-')[2].split('.')[0]) === number - 1);
+  if (prior && (!prev || prev.number < number - 1)) {
+    const source = read(prior,'utf8');
+    const title = text(source.match(/<h1\b[^>]*>(.*?)<\/h1>/is)?.[1]);
+    if (title && !/noindex|<title>\s*\[?draft/i.test(source) && /<\/html>/i.test(source))
+      prev = {number:number - 1, page:prior, title};
+  }
   const pretty = new Date(date).toLocaleDateString('en-US',{timeZone:'UTC',dateStyle:'long'});
   const label = 'Issue '+number;
   const heading = label+': '+escape(title);
