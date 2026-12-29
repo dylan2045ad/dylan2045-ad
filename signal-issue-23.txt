@@ -1,0 +1,177 @@
+[COVER: signal-issue-23-cover.jpg — Dylan's 16:9 cover]
+
+THE SIGNAL · ISSUE 23 · FREE WEEKLY BRIEF BY DYLAN FROM 2045
+
+Published: Tuesday, December 29, 2026 | Opens as text in your browser (not a PDF)
+Free listing: https://payhip.com/b/4tHmb
+
+---
+
+THE HOLIDAY KEYS: THE WEEK AI'S LOCKS, LABS, AND LAWMAKERS GOT TESTED
+
+*Stolen model code, AI attackers inside a lab's own network, five AI CEOs called to Congress, and a new chip built for 100,000-GPU clusters.*
+
+Support The Signal (FREE weekly brief):
+- Donate: https://buymeacoffee.com/dylan2045ad
+- Subscribe for Premium (Full Transmission): https://payhip.com/b/vcXbV
+- $17 Signal Expansion Field Kit: https://payhip.com/b/V472q
+
+---
+
+OPENING: WHO HOLDS THE KEYS?
+
+Over the Christmas holiday, someone got into a Google testing environment. The way in was an employee credential. [VERIFIED]
+
+That is the thread through this issue. The AI race is not only about bigger models and bigger clusters. It is also about keys, checks, and who watches the watchers. [thesis]
+
+This week, Google disclosed a breach. MiniMax said AI attackers broke into its own network during internal tests. Five AI CEOs are listed to testify before Congress on AI safety. And the same week brought a new Chinese datacenter GPU, a funding filing, an AI tool for the heart, and news about Grok 4.8.
+
+Here are the receipts.
+
+---
+
+1. GOOGLE CONFIRMS THE GEMINI 4 CODE THEFT
+
+On December 29, 2026, Alphabet filed a Form 8-K with the SEC. It says Google had a cyber intrusion on December 24 and 25, 2026. The target was a standalone cloud testing environment that hosts Gemini models. [VERIFIED]
+
+The filing says: "The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models - Gemini 4 Hydrogen and Gemini 4 Carbon." [VERIFIED]
+
+Google's security teams blocked the attacker's access to the testing environment. Google reports no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. It saw no indication that the attacker accessed its other models, including unreleased next-generation models. Google says it is working with law enforcement to identify the attacker. [VERIFIED]
+
+Google did not say whether the stolen material included model weights. [VERIFIED — CyberScoop]
+
+The Signal read: One employee credential opened the door to code from two frontier models. Your credentials are part of your AI security. [thesis]
+
+---
+
+2. FIVE AI CEOS TO TESTIFY BEFORE CONGRESS
+
+On December 29, 2026, incoming House Energy and Commerce Committee Chairman Frank Pallone, Jr. (D-NJ) announced a hearing with the CEOs of leading frontier AI companies. The hearing is on February 9, 2027. [VERIFIED]
+
+The committee lists five witnesses: [VERIFIED]
+- Dario Amodei, CEO, Anthropic
+- Sundar Pichai, CEO, Google and Alphabet
+- Mark Zuckerberg, CEO, Meta
+- Sam Altman, CEO, OpenAI
+- Elon Musk, CEO, SpaceX
+
+Pallone said: "The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails." [VERIFIED]
+
+The Signal read: The labs now answer to Congress as well as to their users. Watch what the five CEOs say on February 9. [thesis]
+
+---
+
+3. MOORE THREADS UNVEILS THE S6000 AND A 100,000-GPU CLUSTER DESIGN
+
+On December 29, 2026, Chinese chipmaker Moore Threads launched its MTT S6000 AI chip in Beijing. The company says the S6000 has three times the AI computing power of its previous model, the S5000. [VERIFIED — The Next Web, citing Star Market Daily]
+
+Moore Threads also presented the KUAE 3.0 architecture. It scales the company's 256-GPU C256 supernodes into a 100,000-GPU system. Moore Threads advertises up to 240 exaFLOPS for that system. [VERIFIED — Supercomputing News]
+
+JD.com is testing the S6000. JD.com plans to build a cluster of 100,000 chips with Moore Threads in 2027. [VERIFIED — The Next Web, citing ICsmart]
+
+Read the fine print. In a stock exchange filing, Moore Threads said its new products have no sales revenue yet. The filing also says the 100,000-card cluster solution has not completed commercial validation. [VERIFIED]
+
+The Signal read: A cluster design is not a cluster. Watch for orders and delivery dates. [thesis]
+
+---
+
+4. CODERABBIT DISCLOSES A $53 MILLION RAISE
+
+CodeRabbit, an AI code review platform, filed a Form D with the SEC on December 28, 2026. The filing reports $53,269,947 sold out of $59,999,964 offered. It lists 19 investors. The first sale was on December 16, 2026. [VERIFIED — SEC Form D]
+
+A Form D is a notice of an exempt securities offering. It does not name a valuation. [VERIFIED]
+
+For context, CodeRabbit announced a $143 million raise at a $1.5 billion valuation in August 2026. [VERIFIED — CodeRabbit newsroom]
+
+---
+
+5. MINIMAX SAYS AI ATTACKERS BREACHED ITS OWN NETWORK IN TESTS
+
+On December 28, 2026, Chinese AI developer MiniMax published an account of its internal security testing. MiniMax says automated AI attacks it ran against its own systems got deep into its internal network. Its security team had to deal with simulated break-ins every day. MiniMax gives no count of the break-ins. [VERIFIED — CASRAI, citing MiniMax's article]
+
+MiniMax says the attacks moved at a speed "far beyond expectations" at first. After more than half a month of work on its architecture, it says the chance of a break-in "fell greatly." [VERIFIED — CASRAI]
+
+MiniMax published the account together with an offer to sell its defenses to other organizations. [VERIFIED — CASRAI]
+
+The Signal read: If AI can attack at machine speed, defense must run at machine speed too. This connects to last week's supervision tax. [thesis]
+
+---
+
+6. AI TOOL DETECTS HEART INFLAMMATION YEARS EARLY
+
+Scientists at the University of Oxford developed an AI tool that spots hidden heart inflammation in routine scans, years before it can cause a heart attack. The Guardian reported it on December 29, 2026. [VERIFIED]
+
+The tool reads non-contrast CT scans. Hospitals already use these low-radiation scans to measure calcium. Until now, this inflammation measure needed coronary CT angiography, which uses a contrast dye. [VERIFIED]
+
+Researchers from 27 institutions analyzed basic scans from more than 19,000 patients. They followed the patients for about seven years. The inflammation score predicted cardiovascular risk independently of calcium. [VERIFIED]
+
+Prof Charalambos Antoniades of Oxford said: "This is potentially a gamechanger for cardiovascular prevention." [VERIFIED]
+
+---
+
+7. GROK 4.8 AND ITS PARAMETERS
+
+On December 24, 2026, Elon Musk posted on X that xAI chose a 1.8-trillion-parameter "looped" model for Grok 4.8. He said it "far outperformed the 1.7T unlooped" model. He said the 1.8T model was in reinforcement learning, and that xAI would "release at least a beta version of it shortly after Christmas." He also said a 3.6-trillion-parameter looped model had started training. [VERIFIED — Musk's post on X]
+
+On December 29, 2026, Musk said the Grok 4.8 beta is in testing only inside SpaceX, Tesla, and trusted partners. [VERIFIED — reported by GPTOnline, citing TeslaNorth]
+
+As of December 29, 2026, xAI's model list still shows Grok 4.7 as its newest model. xAI has not published a parameter count for Grok 4.8. The 1.8 trillion figure is Musk's statement. [VERIFIED — xAI docs]
+
+The Signal read: A parameter count from a post is a claim until the maker publishes it. [thesis]
+
+---
+
+NEW ON FUTURENOMICS (FREE)
+
+- Dec 29 — Open Weights, Closed Cash Register — Sand.ai's MAGI-2 Video Model
+
+Listen via the podcast section: https://dylan2045ad.github.io/dylan2045-ad/
+
+---
+
+THE SIGNAL PRO IS OPEN
+
+The Signal stays free. I added a paid tier for readers who work in more than one language.
+
+Every week: one language, the best model, one prompt tip and one false-friend trap.
+
+$3/month or $29/year. First 7 days free. The first 10 members pay $2/month for life with code FOUNDING2.
+
+https://payhip.com/b/yG19X
+
+---
+
+ONE CLEAR NEXT STEP
+
+Check the credentials that your AI tools and agents can use. Share this issue with one person who manages them. If you are not subscribed yet, The Signal is free: https://payhip.com/b/4tHmb
+
+— Dylan, from 2045
+
+---
+
+VERIFIED SOURCES (DECEMBER 24–29, 2026)
+
+1. Alphabet Inc. — Form 8-K, Item 1.05, Material Cybersecurity Incidents (filed Dec 29, 2026): https://www.stocktitan.net/sec-filings/GOOG/8-k-alphabet-inc-reports-material-event-8156e929be1a.html
+2. CyberScoop — Hackers made off with Google's AI code, company says in SEC disclosure (Dec 29, 2026): https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/
+3. House Energy and Commerce Committee Democrats — Pallone Announces February 9 Hearing with AI CEOs (Dec 29, 2026): https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos
+4. The Next Web — Moore Threads unveils AI chip as CEO says US leads 7 to 1 in computing (Dec 29, 2026): https://thenextweb.com/news/moore-threads-ai-chip-s6000-us-china-computing-gap
+5. Supercomputing News — Moore Threads pitches 240-exaFLOPS supercomputer design, but its own filing says the system isn't commercially validated (Dec 29, 2026): https://www.supercomputingonline.com/latest/63270-moore-threads-pitches-240-exaflops-supercomputer-design-but-its-own-filing-says-the-system-isnt-commercially-validated
+6. SEC — CodeRabbit Inc. Form D (filed Dec 28, 2026): https://www.sec.gov/Archives/edgar/data/2014393/000201439326000005/0002014393-26-000005-index.htm
+7. CodeRabbit — CodeRabbit raises $143 million at $1.5 billion valuation (Aug 2026): https://www.coderabbit.ai/newsroom/coderabbit-series-c-agentic-change-management
+8. CASRAI — AI attacks broke into MiniMax's own network again and again in tests (Dec 29, 2026): https://casrai.org/news/minimax-ai-attacks-breached-own-network-2026
+9. The Guardian — New AI tool spots heart inflammation years before it can cause heart attack (Dec 29, 2026): https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack
+10. Elon Musk on X — Grok 4.8 is the 1.8T looped model (Dec 24, 2026): https://x.com/elonmusk/status/2136222634945790377
+11. GPTOnline — Grok 4.8 Beta Stays Inside SpaceX, Tesla and Trusted Partners (Dec 29, 2026): https://gptonline.ai/grok-4-8-beta-spacex-tesla-trusted-partners/
+12. xAI — Grok models and pricing (checked Dec 29, 2026): https://docs.x.ai/developers/models
+
+---
+
+SUPPORT & NEXT STEPS
+
+The Signal is Dylan from 2045's FREE weekly AI brief.
+- Donate (keep The Signal free): https://buymeacoffee.com/dylan2045ad
+- Subscribe for Premium (Full Transmission): https://payhip.com/b/vcXbV
+- Get the $17 Signal Expansion Field Kit: https://payhip.com/b/V472q
+- Free Signal archive & browser reader: https://payhip.com/b/4tHmb
+
+2045 1st Avenue, New York, NY 10029
