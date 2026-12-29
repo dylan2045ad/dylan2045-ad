@@ -7,6 +7,15 @@
   },
   "issues": [
     {
+      "number": 23,
+      "title": "The Holiday Keys",
+      "date": "2026-12-29",
+      "teaser": "Google's Gemini 4 code theft, five AI CEOs called to Congress, Moore Threads' S6000, CodeRabbit's $53M filing, MiniMax, an AI heart tool, and Grok 4.8.",
+      "cover": "signal-issue-23-cover-portrait.jpg",
+      "page": "signal-issue-23.html",
+      "url": "https://payhip.com/b/4tHmb"
+    },
+    {
       "number": 21,
       "title": "The 3D Blind Spot",
       "date": "2026-12-23",
