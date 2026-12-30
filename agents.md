@@ -10,7 +10,6 @@ Dylan From 2045 is an AI-native creator business run by Dylan Francis Jones with
 ## Stores
 
 - Payhip (primary): https://payhip.com/Dylan2045ad
-- Machine-readable catalog: https://dylan2045ad.github.io/dylan2045-ad/catalog.json
 - Gumroad: https://dylan2045ad.gumroad.com
 - Ko-fi: https://ko-fi.com/dylan2045ad
 
