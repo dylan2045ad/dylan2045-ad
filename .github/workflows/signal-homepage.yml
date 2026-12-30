@@ -26,7 +26,7 @@ jobs:
       - name: Update the featured issue and archive
         run: |
           node scripts/sync-signal.mjs
-          git add -- index.html data/issues.json
+          git add -- index.html data/issues.json llms.txt
           for file in signal-issue-*-cover-embedded.*; do
             if [[ -f "$file" && "$file" =~ ^signal-issue-[0-9]+-cover-embedded\.(jpeg|png|webp)$ ]]; then
               git add -- "$file"
