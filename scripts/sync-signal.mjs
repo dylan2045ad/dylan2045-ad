@@ -98,6 +98,18 @@ if (latest) {
   html=html.replaceAll('https://dylan2045ad.github.io/dylan2045-ad/signal-issue-'+current+'.html','https://dylan2045ad.github.io/dylan2045-ad/'+page);
   set(/id="previous-issue" href="[^"]*">[^<]*/,'id="previous-issue" href="'+escape(prev.page)+'">Issue '+prev.number+' — '+escape(prev.title));
   write('data/issues.json',JSON.stringify(data,null,2)+'\n');
+  const base = 'https://dylan2045ad.github.io/dylan2045-ad/';
+  const index = read('llms.txt','utf8');
+  function updateIssue(source, label, issue, suffix = '') {
+    const prefix = '- ' + label + ' issue: ';
+    const lines = source.split('\n');
+    const matches = lines.filter(line => line.startsWith(prefix));
+    if (matches.length !== 1) throw Error('Expected one ' + label + ' issue in llms.txt');
+    return source.replace(matches[0], () =>
+      prefix + 'Issue ' + issue.number + ', ' + issue.title + suffix + ' — ' + base + issue.page);
+  }
+  const updated = updateIssue(index, 'Latest', latest, ' (' + pretty + ')');
+  write('llms.txt', updateIssue(updated, 'Previous', prev));
   write('index.html',html);
   console.log('Featured',page,cover);
 }
