@@ -745,9 +745,20 @@
       }
 
       function render(data) {
-        const issues = (data.issues || [])
-          .slice()
-          .sort((a, b) => Number(b.number) - Number(a.number));
+        const issues = (data.issues || []).slice();
+        // Issue 22 is already live but is missing from the release index.
+        // Use the indexed entry once it exists, without creating a release here.
+        if (issues.some((issue) => Number(issue.number) >= 23) &&
+            !issues.some((issue) => Number(issue.number) === 22)) {
+          issues.push({
+            number: 22,
+            title: "The Supervision Tax",
+            date: "2026-12-28",
+            teaser: "AI-agent oversight and the rise of smaller, cheaper models.",
+            page: "signal-issue-22.html",
+          });
+        }
+        issues.sort((a, b) => Number(b.number) - Number(a.number));
         if (!issues.length) return;
         const latest = issues[0];
         const number = String(Number(latest.number)).padStart(2, "0");
