@@ -20,6 +20,10 @@ const primary = anchorById("cta-kit");
 const freeIssue = anchorById("cta-free");
 const headline = html.match(/id="issue-title">([^<]*)<\/h1>/)[1];
 const teaser = html.match(/id="issue-teaser">\s*([^<]*?)\s*<\/p>/)[1];
+const sampleIndex = { issues: [
+  { number: 23, title: "The Holiday Keys", page: "signal-issue-23.html" },
+  { number: 21, title: "The 3D Blind Spot", page: "signal-issue-21.html" },
+] };
 
 function element() {
   return {
@@ -30,7 +34,7 @@ function element() {
   };
 }
 
-function rendered() {
+function rendered(index = data) {
   const ids = new Map();
   const document = {
     title: "",
@@ -51,7 +55,7 @@ function rendered() {
   const noNetwork = { then() { return this; }, catch() { return this; } };
   const context = { document, fetch: () => noNetwork };
   vm.runInNewContext(script, context, { timeout: 1000 });
-  context.render(data);
+  context.render(index);
   return { document, ids };
 }
 
@@ -81,6 +85,35 @@ it("approved hero copy stays put while cover and archive follow the release inde
   assert.equal(ids.get("cta-free").href, freeIssue.href);
   assert.equal(ids.get("cta-free").textContent, freeIssue.textContent);
   assert.equal(ids.get("issue-cover").src, latest.cover);
-  assert.equal(ids.get("archive").children.length, data.issues.length);
+  const needsFallback = data.issues.some((issue) => Number(issue.number) >= 23) &&
+    !data.issues.some((issue) => Number(issue.number) === 22);
+  assert.equal(ids.get("archive").children.length, data.issues.length + Number(needsFallback));
   assert.ok(document.title.includes(latest.title));
+});
+
+it("restores published Issue 22 as the previous issue and an archive card", () => {
+  const { ids } = rendered(sampleIndex);
+  assert.equal(ids.get("previous-issue").href, "signal-issue-22.html");
+  assert.equal(ids.get("previous-issue").textContent, "Issue 22 — The Supervision Tax");
+  const cards = ids.get("archive").children.filter((card) => card.href === "signal-issue-22.html");
+  assert.equal(cards.length, 1);
+  assert.equal(cards[0].children[1].textContent, "The Supervision Tax");
+});
+
+it("prefers a corrected index without duplicating Issue 22", () => {
+  const index = { ...sampleIndex, issues: [...sampleIndex.issues, {
+    number: 22, title: "The Supervision Tax (indexed)", page: "signal-issue-22.html",
+  }] };
+  const { ids } = rendered(index);
+  assert.equal(ids.get("previous-issue").textContent, "Issue 22 — The Supervision Tax (indexed)");
+  assert.equal(ids.get("archive").children.filter((card) => card.href === "signal-issue-22.html").length, 1);
+});
+
+it("keeps the actual previous issue when a later issue is indexed", () => {
+  const index = { ...sampleIndex, issues: [...sampleIndex.issues, {
+    number: 24, title: "A later issue", page: "signal-issue-24.html",
+  }] };
+  const { ids } = rendered(index);
+  assert.equal(ids.get("previous-issue").href, "signal-issue-23.html");
+  assert.equal(ids.get("archive").children.filter((card) => card.href === "signal-issue-22.html").length, 1);
 });

@@ -79,7 +79,7 @@ if (latest) {
   const pretty = new Date(date).toLocaleDateString('en-US',{timeZone:'UTC',dateStyle:'long'});
   const label = 'Issue '+number;
   const heading = label+': '+escape(title);
-  const image = 'https://dylan2045-ad.netlify.app/'+cover;
+  const image = 'https://dylan2045ad.github.io/dylan2045-ad/'+cover;
   function set(pattern,value) {
     if (!pattern.test(html)) throw Error('Missing homepage field '+pattern);
     html = html.replace(pattern,()=>value);
