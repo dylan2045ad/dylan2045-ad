@@ -666,23 +666,23 @@
               input tokens, the whole request reprices.
             </p>
           </a>
-          <a class="card" href="https://payhip.com/b/4tHmb" target="_blank" rel="noopener">
+          <article class="card">
             <span class="meta">Issue 05 · 2026-09-24</span>
             <strong>Price Floor Week</strong>
             <p>
-              A 5-minute brief. Free on Payhip.
+              Issue link not available here.
             </p>
-          </a>
-          <a class="card" href="https://payhip.com/b/4tHmb" target="_blank" rel="noopener">
+          </article>
+          <article class="card">
             <span class="meta">Issue 03</span>
             <strong>The Credit Market</strong>
-            <p>Free on Payhip.</p>
-          </a>
-          <a class="card" href="signal.html">
+            <p>Issue link not available here.</p>
+          </article>
+          <article class="card">
             <span class="meta">Issue 01</span>
             <strong>The Signal</strong>
-            <p>Issue 01, free on this site.</p>
-          </a>
+            <p>Issue link not available here.</p>
+          </article>
         </div>
       </section>
     </div>
@@ -799,10 +799,15 @@
         issues.forEach((issue) => {
           const href = safeUrl(issue.page) || safeUrl(issue.url);
           if (!href) return;
-          const card = document.createElement("a");
+          // Shared current-issue destinations cannot serve as historical issue links.
+          const historical = Number(issue.number) < Number(latest.number);
+          const sharedPayhip = !safeUrl(issue.page) && href === safeUrl(data.canonicalPayhip);
+          const oldSignalLanding = Number(issue.number) === 1 && href === "signal.html";
+          const unavailable = historical && (sharedPayhip || oldSignalLanding);
+          const card = document.createElement(unavailable ? "article" : "a");
           card.className = "card";
-          card.href = href;
-          if (external(href)) {
+          if (!unavailable) card.href = href;
+          if (!unavailable && external(href)) {
             card.target = "_blank";
             card.rel = "noopener";
           }
@@ -814,7 +819,7 @@
           const strong = document.createElement("strong");
           strong.textContent = issue.title || "";
           const copy = document.createElement("p");
-          copy.textContent = issue.teaser || "";
+          copy.textContent = unavailable ? "Issue link not available here." : (issue.teaser || "");
           card.append(meta, strong, copy);
           if (Number(issue.number) === 7) {
             const wrap = document.createElement("div");
@@ -843,4 +848,3 @@
     </script>
   </body>
 </html>
-
