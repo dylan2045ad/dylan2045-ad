@@ -42,7 +42,7 @@ function rendered(index = data) {
       if (!ids.has(id)) ids.set(id, element());
       return ids.get(id);
     },
-    createElement() { return element(); },
+    createElement(tagName) { return Object.assign(element(), { tagName }); },
   };
   Object.assign(document.getElementById("cta-kit"), primary, {
     target: "_blank", rel: "noopener",
@@ -116,4 +116,27 @@ it("keeps the actual previous issue when a later issue is indexed", () => {
   const { ids } = rendered(index);
   assert.equal(ids.get("previous-issue").href, "signal-issue-23.html");
   assert.equal(ids.get("archive").children.filter((card) => card.href === "signal-issue-22.html").length, 1);
+});
+
+it("retains historical issues without falsely linking them to the current issue", () => {
+  const { ids } = rendered();
+  const cards = ids.get("archive").children;
+  for (const issue of ["08", "05", "03", "01"]) {
+    const card = cards.find((entry) => entry.children[0]?.textContent.startsWith(`Issue ${issue}`));
+    assert.ok(card, `missing issue ${issue}`);
+    assert.equal(card.tagName, "article");
+    assert.equal(card.href, "");
+    assert.equal(card.children[2].textContent, "Issue link not available here.");
+  }
+  const issue23 = cards.find((entry) => entry.children[0]?.textContent.startsWith("Issue 23"));
+  assert.equal(issue23.tagName, "a");
+  assert.equal(issue23.href, "signal-issue-23.html");
+});
+
+it("uses an issue-specific historical link when one becomes available", () => {
+  const index = { ...data, issues: data.issues.map((issue) => Number(issue.number) === 8
+    ? { ...issue, page: "signal-issue-08.html" } : issue) };
+  const { ids } = rendered(index);
+  const card = ids.get("archive").children.find((entry) => entry.href === "signal-issue-08.html");
+  assert.equal(card.tagName, "a");
 });
